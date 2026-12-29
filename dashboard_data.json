@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 00:56:49",
+  "generated_at": "2026-12-30 01:09:44",
   "markets": {
     "US": {
       "benchmark": "SPY",
@@ -27,17 +27,17 @@
           "name": "网络安全",
           "group": "细分主题",
           "is_emerging": false,
-          "close_price": 120.0,
-          "rs_raw": 0.16257,
-          "z_rsr": 3.279,
-          "z_rsm": 3.396,
-          "z_trend": 3.629,
+          "close_price": 121.34,
+          "rs_raw": 0.16474,
+          "z_rsr": 3.438,
+          "z_rsm": 3.421,
+          "z_trend": 3.79,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 26.23,
-            "rsm_pts": 27.17,
-            "trend_pts": 14.51,
-            "raw_total": 117.91
+            "rsr_pts": 27.5,
+            "rsm_pts": 27.36,
+            "trend_pts": 15.16,
+            "raw_total": 120.02
           },
           "heatmap_score": 100.0,
           "score_delta_5d": 0.0,
@@ -117,8 +117,8 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 3.279,
-              "z_rsm": 3.396,
+              "z_rsr": 3.438,
+              "z_rsm": 3.421,
               "score": 100.0,
               "quadrant": "Leading"
             }
@@ -253,10 +253,10 @@
             {
               "date": "2026-12-29",
               "score": 100.0,
-              "rs_raw": 0.16257,
-              "z_rsr": 3.279,
-              "z_rsm": 3.396,
-              "z_trend": 3.629,
+              "rs_raw": 0.16474,
+              "z_rsr": 3.438,
+              "z_rsm": 3.421,
+              "z_trend": 3.79,
               "quadrant": "Leading"
             }
           ]
@@ -266,21 +266,21 @@
           "name": "通讯服务",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 116.57,
-          "rs_raw": 0.15793,
-          "z_rsr": 1.501,
-          "z_rsm": 1.342,
-          "z_trend": 1.685,
+          "close_price": 116.0,
+          "rs_raw": 0.1575,
+          "z_rsr": 1.365,
+          "z_rsm": 1.328,
+          "z_trend": 1.526,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 12.01,
-            "rsm_pts": 10.74,
-            "trend_pts": 6.74,
-            "raw_total": 79.49
+            "rsr_pts": 10.92,
+            "rsm_pts": 10.62,
+            "trend_pts": 6.1,
+            "raw_total": 77.64
           },
-          "heatmap_score": 79.5,
-          "score_delta_5d": 1.0,
-          "score_delta_20d": 17.09,
+          "heatmap_score": 77.6,
+          "score_delta_5d": -0.9,
+          "score_delta_20d": 15.25,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -356,9 +356,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 1.501,
-              "z_rsm": 1.342,
-              "score": 79.5,
+              "z_rsr": 1.365,
+              "z_rsm": 1.328,
+              "score": 77.6,
               "quadrant": "Leading"
             }
           ],
@@ -491,11 +491,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 79.5,
-              "rs_raw": 0.15793,
-              "z_rsr": 1.501,
-              "z_rsm": 1.342,
-              "z_trend": 1.685,
+              "score": 77.6,
+              "rs_raw": 0.1575,
+              "z_rsr": 1.365,
+              "z_rsm": 1.328,
+              "z_trend": 1.526,
               "quadrant": "Leading"
             }
           ]
@@ -505,21 +505,21 @@
           "name": "国防军工",
           "group": "细分主题",
           "is_emerging": false,
-          "close_price": 75.65,
-          "rs_raw": 0.10249,
-          "z_rsr": 1.356,
-          "z_rsm": 0.727,
-          "z_trend": 1.239,
+          "close_price": 75.23,
+          "rs_raw": 0.10214,
+          "z_rsr": 1.211,
+          "z_rsm": 0.714,
+          "z_trend": 1.089,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 10.85,
-            "rsm_pts": 5.82,
-            "trend_pts": 4.96,
-            "raw_total": 71.63
+            "rsr_pts": 9.69,
+            "rsm_pts": 5.71,
+            "trend_pts": 4.35,
+            "raw_total": 69.75
           },
-          "heatmap_score": 71.6,
-          "score_delta_5d": -2.1,
-          "score_delta_20d": 9.62,
+          "heatmap_score": 69.8,
+          "score_delta_5d": -4.0,
+          "score_delta_20d": 7.76,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -595,9 +595,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 1.356,
-              "z_rsm": 0.727,
-              "score": 71.6,
+              "z_rsr": 1.211,
+              "z_rsm": 0.714,
+              "score": 69.8,
               "quadrant": "Leading"
             }
           ],
@@ -730,11 +730,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 71.6,
-              "rs_raw": 0.10249,
-              "z_rsr": 1.356,
-              "z_rsm": 0.727,
-              "z_trend": 1.239,
+              "score": 69.8,
+              "rs_raw": 0.10214,
+              "z_rsr": 1.211,
+              "z_rsm": 0.714,
+              "z_trend": 1.089,
               "quadrant": "Leading"
             }
           ]
@@ -744,21 +744,21 @@
           "name": "商业航天",
           "group": "前沿主题",
           "is_emerging": false,
-          "close_price": 41.5,
-          "rs_raw": 0.05622,
-          "z_rsr": 0.549,
-          "z_rsm": 0.954,
-          "z_trend": 0.657,
+          "close_price": 41.39,
+          "rs_raw": 0.05619,
+          "z_rsr": 0.51,
+          "z_rsm": 0.948,
+          "z_trend": 0.609,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 4.39,
-            "rsm_pts": 7.63,
-            "trend_pts": 2.63,
-            "raw_total": 64.65
+            "rsr_pts": 4.08,
+            "rsm_pts": 7.59,
+            "trend_pts": 2.44,
+            "raw_total": 64.11
           },
-          "heatmap_score": 64.7,
-          "score_delta_5d": -2.7,
-          "score_delta_20d": 18.78,
+          "heatmap_score": 64.1,
+          "score_delta_5d": -3.3,
+          "score_delta_20d": 18.23,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -830,9 +830,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 0.549,
-              "z_rsm": 0.954,
-              "score": 64.7,
+              "z_rsr": 0.51,
+              "z_rsm": 0.948,
+              "score": 64.1,
               "quadrant": "Leading"
             }
           ],
@@ -965,481 +965,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 64.7,
-              "rs_raw": 0.05622,
-              "z_rsr": 0.549,
-              "z_rsm": 0.954,
-              "z_trend": 0.657,
-              "quadrant": "Leading"
-            }
-          ]
-        },
-        {
-          "symbol": "XLRE",
-          "name": "房地产",
-          "group": "核心行业",
-          "is_emerging": false,
-          "close_price": 45.06,
-          "rs_raw": 0.06104,
-          "z_rsr": 0.874,
-          "z_rsm": 0.226,
-          "z_trend": 0.632,
-          "factor_contrib": {
-            "base": 50.0,
-            "rsr_pts": 6.99,
-            "rsm_pts": 1.81,
-            "trend_pts": 2.53,
-            "raw_total": 61.33
-          },
-          "heatmap_score": 61.3,
-          "score_delta_5d": 2.6,
-          "score_delta_20d": -4.81,
-          "quadrant": "Leading",
-          "conviction": null,
-          "rotation_nature": null,
-          "has_alert": false,
-          "alert": null,
-          "trail": [
-            {
-              "date": "2026-12-15",
-              "z_rsr": 1.035,
-              "z_rsm": 0.021,
-              "score": 62.5,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-16",
-              "z_rsr": 1.185,
-              "z_rsm": 0.126,
-              "score": 65.1,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-17",
-              "z_rsr": 1.09,
-              "z_rsm": 0.253,
-              "score": 64.4,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-18",
-              "z_rsr": 0.778,
-              "z_rsm": 0.305,
-              "score": 60.8,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-21",
-              "z_rsr": 0.625,
-              "z_rsm": 0.274,
-              "score": 58.7,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-22",
-              "z_rsr": 0.807,
-              "z_rsm": 0.288,
-              "score": 61.2,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-23",
-              "z_rsr": 0.842,
-              "z_rsm": 0.316,
-              "score": 61.7,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-24",
-              "z_rsr": 0.921,
-              "z_rsm": 0.297,
-              "score": 62.5,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-28",
-              "z_rsr": 1.004,
-              "z_rsm": 0.285,
-              "score": 63.4,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-29",
-              "z_rsr": 0.874,
-              "z_rsm": 0.226,
-              "score": 61.3,
-              "quadrant": "Leading"
-            }
-          ],
-          "history_15d": [
-            {
-              "date": "2026-12-08",
-              "score": 61.1,
-              "rs_raw": 0.06045,
-              "z_rsr": 0.685,
-              "z_rsm": 0.367,
-              "z_trend": 0.672,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-09",
-              "score": 60.1,
-              "rs_raw": 0.0606,
-              "z_rsr": 0.717,
-              "z_rsm": 0.199,
-              "z_trend": 0.698,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-10",
-              "score": 58.9,
-              "rs_raw": 0.06125,
-              "z_rsr": 0.75,
-              "z_rsm": -0.008,
-              "z_trend": 0.733,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-11",
-              "score": 59.1,
-              "rs_raw": 0.06138,
-              "z_rsr": 0.851,
-              "z_rsm": -0.123,
-              "z_trend": 0.826,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-14",
-              "score": 60.3,
-              "rs_raw": 0.06203,
-              "z_rsr": 0.93,
-              "z_rsm": -0.097,
-              "z_trend": 0.912,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-15",
-              "score": 62.5,
-              "rs_raw": 0.06278,
-              "z_rsr": 1.035,
-              "z_rsm": 0.021,
-              "z_trend": 1.009,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-16",
-              "score": 65.1,
-              "rs_raw": 0.06246,
-              "z_rsr": 1.185,
-              "z_rsm": 0.126,
-              "z_trend": 1.146,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-17",
-              "score": 64.4,
-              "rs_raw": 0.06108,
-              "z_rsr": 1.09,
-              "z_rsm": 0.253,
-              "z_trend": 0.911,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-18",
-              "score": 60.8,
-              "rs_raw": 0.06032,
-              "z_rsr": 0.778,
-              "z_rsm": 0.305,
-              "z_trend": 0.546,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-21",
-              "score": 58.7,
-              "rs_raw": 0.06007,
-              "z_rsr": 0.625,
-              "z_rsm": 0.274,
-              "z_trend": 0.375,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-22",
-              "score": 61.2,
-              "rs_raw": 0.06071,
-              "z_rsr": 0.807,
-              "z_rsm": 0.288,
-              "z_trend": 0.599,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-23",
-              "score": 61.7,
-              "rs_raw": 0.06078,
-              "z_rsr": 0.842,
-              "z_rsm": 0.316,
-              "z_trend": 0.605,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-24",
-              "score": 62.5,
-              "rs_raw": 0.06102,
-              "z_rsr": 0.921,
-              "z_rsm": 0.297,
-              "z_trend": 0.694,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-28",
-              "score": 63.4,
-              "rs_raw": 0.06117,
-              "z_rsr": 1.004,
-              "z_rsm": 0.285,
-              "z_trend": 0.777,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-29",
-              "score": 61.3,
-              "rs_raw": 0.06104,
-              "z_rsr": 0.874,
-              "z_rsm": 0.226,
-              "z_trend": 0.632,
-              "quadrant": "Leading"
-            }
-          ]
-        },
-        {
-          "symbol": "ESPO",
-          "name": "游戏与电竞IP",
-          "group": "前沿主题",
-          "is_emerging": false,
-          "close_price": 105.09,
-          "rs_raw": 0.14238,
-          "z_rsr": 0.828,
-          "z_rsm": 0.119,
-          "z_trend": 0.695,
-          "factor_contrib": {
-            "base": 50.0,
-            "rsr_pts": 6.62,
-            "rsm_pts": 0.95,
-            "trend_pts": 2.78,
-            "raw_total": 60.35
-          },
-          "heatmap_score": 60.4,
-          "score_delta_5d": -5.1,
-          "score_delta_20d": -8.92,
-          "quadrant": "Leading",
-          "conviction": null,
-          "rotation_nature": null,
-          "has_alert": false,
-          "alert": null,
-          "trail": [
-            {
-              "date": "2026-12-15",
-              "z_rsr": 1.037,
-              "z_rsm": 0.449,
-              "score": 66.0,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-16",
-              "z_rsr": 0.691,
-              "z_rsm": 0.366,
-              "score": 60.8,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-17",
-              "z_rsr": 0.74,
-              "z_rsm": 0.454,
-              "score": 61.8,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-18",
-              "z_rsr": 0.729,
-              "z_rsm": 0.57,
-              "score": 62.5,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-21",
-              "z_rsr": 0.947,
-              "z_rsm": 0.595,
-              "score": 65.4,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-22",
-              "z_rsr": 0.982,
-              "z_rsm": 0.609,
-              "score": 66.2,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-23",
-              "z_rsr": 0.966,
-              "z_rsm": 0.541,
-              "score": 65.4,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-24",
-              "z_rsr": 0.896,
-              "z_rsm": 0.366,
-              "score": 63.2,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-28",
-              "z_rsr": 0.744,
-              "z_rsm": 0.208,
-              "score": 60.0,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-29",
-              "z_rsr": 0.828,
-              "z_rsm": 0.119,
-              "score": 60.4,
-              "quadrant": "Leading"
-            }
-          ],
-          "history_15d": [
-            {
-              "date": "2026-12-08",
-              "score": 66.3,
-              "rs_raw": 0.14242,
-              "z_rsr": 0.848,
-              "z_rsm": 0.784,
-              "z_trend": 0.817,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-09",
-              "score": 70.0,
-              "rs_raw": 0.14489,
-              "z_rsr": 1.148,
-              "z_rsm": 0.776,
-              "z_trend": 1.149,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-10",
-              "score": 70.2,
-              "rs_raw": 0.14758,
-              "z_rsr": 1.234,
-              "z_rsm": 0.662,
-              "z_trend": 1.255,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-11",
-              "score": 69.2,
-              "rs_raw": 0.1467,
-              "z_rsr": 1.228,
-              "z_rsm": 0.548,
-              "z_trend": 1.24,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-14",
-              "score": 66.5,
-              "rs_raw": 0.14611,
-              "z_rsr": 1.052,
-              "z_rsm": 0.489,
-              "z_trend": 1.048,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-15",
-              "score": 66.0,
-              "rs_raw": 0.14684,
-              "z_rsr": 1.037,
-              "z_rsm": 0.449,
-              "z_trend": 1.022,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-16",
-              "score": 60.8,
-              "rs_raw": 0.14225,
-              "z_rsr": 0.691,
-              "z_rsm": 0.366,
-              "z_trend": 0.589,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-17",
-              "score": 61.8,
-              "rs_raw": 0.14062,
-              "z_rsr": 0.74,
-              "z_rsm": 0.454,
-              "z_trend": 0.558,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-18",
-              "score": 62.5,
-              "rs_raw": 0.14066,
-              "z_rsr": 0.729,
-              "z_rsm": 0.57,
-              "z_trend": 0.539,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-21",
-              "score": 65.4,
-              "rs_raw": 0.1426,
-              "z_rsr": 0.947,
-              "z_rsm": 0.595,
-              "z_trend": 0.779,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-22",
-              "score": 66.2,
-              "rs_raw": 0.14317,
-              "z_rsr": 0.982,
-              "z_rsm": 0.609,
-              "z_trend": 0.869,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-23",
-              "score": 65.4,
-              "rs_raw": 0.14299,
-              "z_rsr": 0.966,
-              "z_rsm": 0.541,
-              "z_trend": 0.835,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-24",
-              "score": 63.2,
-              "rs_raw": 0.14258,
-              "z_rsr": 0.896,
-              "z_rsm": 0.366,
-              "z_trend": 0.764,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-28",
-              "score": 60.0,
-              "rs_raw": 0.14142,
-              "z_rsr": 0.744,
-              "z_rsm": 0.208,
-              "z_trend": 0.598,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-29",
-              "score": 60.4,
-              "rs_raw": 0.14238,
-              "z_rsr": 0.828,
-              "z_rsm": 0.119,
-              "z_trend": 0.695,
+              "score": 64.1,
+              "rs_raw": 0.05619,
+              "z_rsr": 0.51,
+              "z_rsm": 0.948,
+              "z_trend": 0.609,
               "quadrant": "Leading"
             }
           ]
@@ -1449,21 +979,21 @@
           "name": "应用软件",
           "group": "细分主题",
           "is_emerging": false,
-          "close_price": 104.56,
-          "rs_raw": 0.14166,
-          "z_rsr": 0.156,
-          "z_rsm": 0.906,
-          "z_trend": 0.348,
+          "close_price": 104.9,
+          "rs_raw": 0.14243,
+          "z_rsr": 0.264,
+          "z_rsm": 0.918,
+          "z_trend": 0.458,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 1.25,
-            "rsm_pts": 7.25,
-            "trend_pts": 1.39,
-            "raw_total": 59.89
+            "rsr_pts": 2.11,
+            "rsm_pts": 7.34,
+            "trend_pts": 1.83,
+            "raw_total": 61.28
           },
-          "heatmap_score": 59.9,
-          "score_delta_5d": 0.4,
-          "score_delta_20d": 22.71,
+          "heatmap_score": 61.3,
+          "score_delta_5d": 1.8,
+          "score_delta_20d": 24.1,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -1535,9 +1065,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 0.156,
-              "z_rsm": 0.906,
-              "score": 59.9,
+              "z_rsr": 0.264,
+              "z_rsm": 0.918,
+              "score": 61.3,
               "quadrant": "Leading"
             }
           ],
@@ -1670,11 +1200,481 @@
             },
             {
               "date": "2026-12-29",
-              "score": 59.9,
-              "rs_raw": 0.14166,
-              "z_rsr": 0.156,
-              "z_rsm": 0.906,
-              "z_trend": 0.348,
+              "score": 61.3,
+              "rs_raw": 0.14243,
+              "z_rsr": 0.264,
+              "z_rsm": 0.918,
+              "z_trend": 0.458,
+              "quadrant": "Leading"
+            }
+          ]
+        },
+        {
+          "symbol": "XLRE",
+          "name": "房地产",
+          "group": "核心行业",
+          "is_emerging": false,
+          "close_price": 44.99,
+          "rs_raw": 0.06107,
+          "z_rsr": 0.843,
+          "z_rsm": 0.227,
+          "z_trend": 0.611,
+          "factor_contrib": {
+            "base": 50.0,
+            "rsr_pts": 6.74,
+            "rsm_pts": 1.81,
+            "trend_pts": 2.44,
+            "raw_total": 60.99
+          },
+          "heatmap_score": 61.0,
+          "score_delta_5d": 2.3,
+          "score_delta_20d": -5.13,
+          "quadrant": "Leading",
+          "conviction": null,
+          "rotation_nature": null,
+          "has_alert": false,
+          "alert": null,
+          "trail": [
+            {
+              "date": "2026-12-15",
+              "z_rsr": 1.035,
+              "z_rsm": 0.021,
+              "score": 62.5,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-16",
+              "z_rsr": 1.185,
+              "z_rsm": 0.126,
+              "score": 65.1,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-17",
+              "z_rsr": 1.09,
+              "z_rsm": 0.253,
+              "score": 64.4,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-18",
+              "z_rsr": 0.778,
+              "z_rsm": 0.305,
+              "score": 60.8,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-21",
+              "z_rsr": 0.625,
+              "z_rsm": 0.274,
+              "score": 58.7,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-22",
+              "z_rsr": 0.807,
+              "z_rsm": 0.288,
+              "score": 61.2,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-23",
+              "z_rsr": 0.842,
+              "z_rsm": 0.316,
+              "score": 61.7,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-24",
+              "z_rsr": 0.921,
+              "z_rsm": 0.297,
+              "score": 62.5,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-28",
+              "z_rsr": 1.004,
+              "z_rsm": 0.285,
+              "score": 63.4,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-29",
+              "z_rsr": 0.843,
+              "z_rsm": 0.227,
+              "score": 61.0,
+              "quadrant": "Leading"
+            }
+          ],
+          "history_15d": [
+            {
+              "date": "2026-12-08",
+              "score": 61.1,
+              "rs_raw": 0.06045,
+              "z_rsr": 0.685,
+              "z_rsm": 0.367,
+              "z_trend": 0.672,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-09",
+              "score": 60.1,
+              "rs_raw": 0.0606,
+              "z_rsr": 0.717,
+              "z_rsm": 0.199,
+              "z_trend": 0.698,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-10",
+              "score": 58.9,
+              "rs_raw": 0.06125,
+              "z_rsr": 0.75,
+              "z_rsm": -0.008,
+              "z_trend": 0.733,
+              "quadrant": "Weakening"
+            },
+            {
+              "date": "2026-12-11",
+              "score": 59.1,
+              "rs_raw": 0.06138,
+              "z_rsr": 0.851,
+              "z_rsm": -0.123,
+              "z_trend": 0.826,
+              "quadrant": "Weakening"
+            },
+            {
+              "date": "2026-12-14",
+              "score": 60.3,
+              "rs_raw": 0.06203,
+              "z_rsr": 0.93,
+              "z_rsm": -0.097,
+              "z_trend": 0.912,
+              "quadrant": "Weakening"
+            },
+            {
+              "date": "2026-12-15",
+              "score": 62.5,
+              "rs_raw": 0.06278,
+              "z_rsr": 1.035,
+              "z_rsm": 0.021,
+              "z_trend": 1.009,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-16",
+              "score": 65.1,
+              "rs_raw": 0.06246,
+              "z_rsr": 1.185,
+              "z_rsm": 0.126,
+              "z_trend": 1.146,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-17",
+              "score": 64.4,
+              "rs_raw": 0.06108,
+              "z_rsr": 1.09,
+              "z_rsm": 0.253,
+              "z_trend": 0.911,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-18",
+              "score": 60.8,
+              "rs_raw": 0.06032,
+              "z_rsr": 0.778,
+              "z_rsm": 0.305,
+              "z_trend": 0.546,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-21",
+              "score": 58.7,
+              "rs_raw": 0.06007,
+              "z_rsr": 0.625,
+              "z_rsm": 0.274,
+              "z_trend": 0.375,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-22",
+              "score": 61.2,
+              "rs_raw": 0.06071,
+              "z_rsr": 0.807,
+              "z_rsm": 0.288,
+              "z_trend": 0.599,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-23",
+              "score": 61.7,
+              "rs_raw": 0.06078,
+              "z_rsr": 0.842,
+              "z_rsm": 0.316,
+              "z_trend": 0.605,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-24",
+              "score": 62.5,
+              "rs_raw": 0.06102,
+              "z_rsr": 0.921,
+              "z_rsm": 0.297,
+              "z_trend": 0.694,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-28",
+              "score": 63.4,
+              "rs_raw": 0.06117,
+              "z_rsr": 1.004,
+              "z_rsm": 0.285,
+              "z_trend": 0.777,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-29",
+              "score": 61.0,
+              "rs_raw": 0.06107,
+              "z_rsr": 0.843,
+              "z_rsm": 0.227,
+              "z_trend": 0.611,
+              "quadrant": "Leading"
+            }
+          ]
+        },
+        {
+          "symbol": "ESPO",
+          "name": "游戏与电竞IP",
+          "group": "前沿主题",
+          "is_emerging": false,
+          "close_price": 104.81,
+          "rs_raw": 0.14229,
+          "z_rsr": 0.773,
+          "z_rsm": 0.117,
+          "z_trend": 0.642,
+          "factor_contrib": {
+            "base": 50.0,
+            "rsr_pts": 6.18,
+            "rsm_pts": 0.93,
+            "trend_pts": 2.57,
+            "raw_total": 59.68
+          },
+          "heatmap_score": 59.7,
+          "score_delta_5d": -5.8,
+          "score_delta_20d": -9.58,
+          "quadrant": "Leading",
+          "conviction": null,
+          "rotation_nature": null,
+          "has_alert": false,
+          "alert": null,
+          "trail": [
+            {
+              "date": "2026-12-15",
+              "z_rsr": 1.037,
+              "z_rsm": 0.449,
+              "score": 66.0,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-16",
+              "z_rsr": 0.691,
+              "z_rsm": 0.366,
+              "score": 60.8,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-17",
+              "z_rsr": 0.74,
+              "z_rsm": 0.454,
+              "score": 61.8,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-18",
+              "z_rsr": 0.729,
+              "z_rsm": 0.57,
+              "score": 62.5,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-21",
+              "z_rsr": 0.947,
+              "z_rsm": 0.595,
+              "score": 65.4,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-22",
+              "z_rsr": 0.982,
+              "z_rsm": 0.609,
+              "score": 66.2,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-23",
+              "z_rsr": 0.966,
+              "z_rsm": 0.541,
+              "score": 65.4,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-24",
+              "z_rsr": 0.896,
+              "z_rsm": 0.366,
+              "score": 63.2,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-28",
+              "z_rsr": 0.744,
+              "z_rsm": 0.208,
+              "score": 60.0,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-29",
+              "z_rsr": 0.773,
+              "z_rsm": 0.117,
+              "score": 59.7,
+              "quadrant": "Leading"
+            }
+          ],
+          "history_15d": [
+            {
+              "date": "2026-12-08",
+              "score": 66.3,
+              "rs_raw": 0.14242,
+              "z_rsr": 0.848,
+              "z_rsm": 0.784,
+              "z_trend": 0.817,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-09",
+              "score": 70.0,
+              "rs_raw": 0.14489,
+              "z_rsr": 1.148,
+              "z_rsm": 0.776,
+              "z_trend": 1.149,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-10",
+              "score": 70.2,
+              "rs_raw": 0.14758,
+              "z_rsr": 1.234,
+              "z_rsm": 0.662,
+              "z_trend": 1.255,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-11",
+              "score": 69.2,
+              "rs_raw": 0.1467,
+              "z_rsr": 1.228,
+              "z_rsm": 0.548,
+              "z_trend": 1.24,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-14",
+              "score": 66.5,
+              "rs_raw": 0.14611,
+              "z_rsr": 1.052,
+              "z_rsm": 0.489,
+              "z_trend": 1.048,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-15",
+              "score": 66.0,
+              "rs_raw": 0.14684,
+              "z_rsr": 1.037,
+              "z_rsm": 0.449,
+              "z_trend": 1.022,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-16",
+              "score": 60.8,
+              "rs_raw": 0.14225,
+              "z_rsr": 0.691,
+              "z_rsm": 0.366,
+              "z_trend": 0.589,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-17",
+              "score": 61.8,
+              "rs_raw": 0.14062,
+              "z_rsr": 0.74,
+              "z_rsm": 0.454,
+              "z_trend": 0.558,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-18",
+              "score": 62.5,
+              "rs_raw": 0.14066,
+              "z_rsr": 0.729,
+              "z_rsm": 0.57,
+              "z_trend": 0.539,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-21",
+              "score": 65.4,
+              "rs_raw": 0.1426,
+              "z_rsr": 0.947,
+              "z_rsm": 0.595,
+              "z_trend": 0.779,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-22",
+              "score": 66.2,
+              "rs_raw": 0.14317,
+              "z_rsr": 0.982,
+              "z_rsm": 0.609,
+              "z_trend": 0.869,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-23",
+              "score": 65.4,
+              "rs_raw": 0.14299,
+              "z_rsr": 0.966,
+              "z_rsm": 0.541,
+              "z_trend": 0.835,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-24",
+              "score": 63.2,
+              "rs_raw": 0.14258,
+              "z_rsr": 0.896,
+              "z_rsm": 0.366,
+              "z_trend": 0.764,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-28",
+              "score": 60.0,
+              "rs_raw": 0.14142,
+              "z_rsr": 0.744,
+              "z_rsm": 0.208,
+              "z_trend": 0.598,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-29",
+              "score": 59.7,
+              "rs_raw": 0.14229,
+              "z_rsr": 0.773,
+              "z_rsm": 0.117,
+              "z_trend": 0.642,
               "quadrant": "Leading"
             }
           ]
@@ -1684,21 +1684,21 @@
           "name": "机器人与AI",
           "group": "前沿主题",
           "is_emerging": false,
-          "close_price": 31.57,
+          "close_price": 31.5,
           "rs_raw": 0.04277,
-          "z_rsr": -0.325,
-          "z_rsm": 0.644,
-          "z_trend": -0.032,
+          "z_rsr": -0.308,
+          "z_rsm": 0.641,
+          "z_trend": -0.03,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -2.6,
-            "rsm_pts": 5.15,
-            "trend_pts": -0.13,
-            "raw_total": 52.42
+            "rsr_pts": -2.46,
+            "rsm_pts": 5.13,
+            "trend_pts": -0.12,
+            "raw_total": 52.55
           },
-          "heatmap_score": 52.4,
-          "score_delta_5d": 4.4,
-          "score_delta_20d": 17.33,
+          "heatmap_score": 52.5,
+          "score_delta_5d": 4.5,
+          "score_delta_20d": 17.45,
           "quadrant": "Improving",
           "conviction": null,
           "rotation_nature": null,
@@ -1770,9 +1770,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.325,
-              "z_rsm": 0.644,
-              "score": 52.4,
+              "z_rsr": -0.308,
+              "z_rsm": 0.641,
+              "score": 52.5,
               "quadrant": "Improving"
             }
           ],
@@ -1905,11 +1905,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 52.4,
+              "score": 52.5,
               "rs_raw": 0.04277,
-              "z_rsr": -0.325,
-              "z_rsm": 0.644,
-              "z_trend": -0.032,
+              "z_rsr": -0.308,
+              "z_rsm": 0.641,
+              "z_trend": -0.03,
               "quadrant": "Improving"
             }
           ]
@@ -1919,21 +1919,21 @@
           "name": "纳指100",
           "group": "基准风格",
           "is_emerging": false,
-          "close_price": 678.1,
-          "rs_raw": 0.91867,
-          "z_rsr": -0.304,
-          "z_rsm": 0.41,
-          "z_trend": -0.059,
+          "close_price": 677.71,
+          "rs_raw": 0.9201,
+          "z_rsr": -0.257,
+          "z_rsm": 0.412,
+          "z_trend": -0.02,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -2.43,
-            "rsm_pts": 3.28,
-            "trend_pts": -0.24,
-            "raw_total": 50.61
+            "rsr_pts": -2.06,
+            "rsm_pts": 3.3,
+            "trend_pts": -0.08,
+            "raw_total": 51.16
           },
-          "heatmap_score": 50.6,
-          "score_delta_5d": 4.1,
-          "score_delta_20d": 13.19,
+          "heatmap_score": 51.2,
+          "score_delta_5d": 4.6,
+          "score_delta_20d": 13.74,
           "quadrant": "Improving",
           "conviction": "Watch",
           "rotation_nature": "Fundamental_Driven",
@@ -2005,9 +2005,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.304,
-              "z_rsm": 0.41,
-              "score": 50.6,
+              "z_rsr": -0.257,
+              "z_rsm": 0.412,
+              "score": 51.2,
               "quadrant": "Improving"
             }
           ],
@@ -2140,11 +2140,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 50.6,
-              "rs_raw": 0.91867,
-              "z_rsr": -0.304,
-              "z_rsm": 0.41,
-              "z_trend": -0.059,
+              "score": 51.2,
+              "rs_raw": 0.9201,
+              "z_rsr": -0.257,
+              "z_rsm": 0.412,
+              "z_trend": -0.02,
               "quadrant": "Improving"
             }
           ]
@@ -2154,21 +2154,21 @@
           "name": "工业",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 169.52,
-          "rs_raw": 0.22966,
-          "z_rsr": 0.227,
+          "close_price": 169.08,
+          "rs_raw": 0.22955,
+          "z_rsr": 0.205,
           "z_rsm": -0.25,
-          "z_trend": 0.179,
+          "z_trend": 0.158,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 1.82,
+            "rsr_pts": 1.64,
             "rsm_pts": -2.0,
-            "trend_pts": 0.72,
-            "raw_total": 50.54
+            "trend_pts": 0.63,
+            "raw_total": 50.27
           },
-          "heatmap_score": 50.5,
-          "score_delta_5d": 1.6,
-          "score_delta_20d": -5.59,
+          "heatmap_score": 50.3,
+          "score_delta_5d": 1.4,
+          "score_delta_20d": -5.85,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -2240,9 +2240,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 0.227,
+              "z_rsr": 0.205,
               "z_rsm": -0.25,
-              "score": 50.5,
+              "score": 50.3,
               "quadrant": "Weakening"
             }
           ],
@@ -2375,246 +2375,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 50.5,
-              "rs_raw": 0.22966,
-              "z_rsr": 0.227,
+              "score": 50.3,
+              "rs_raw": 0.22955,
+              "z_rsr": 0.205,
               "z_rsm": -0.25,
-              "z_trend": 0.179,
-              "quadrant": "Weakening"
-            }
-          ]
-        },
-        {
-          "symbol": "XBI",
-          "name": "生物科技",
-          "group": "细分主题",
-          "is_emerging": false,
-          "close_price": 155.78,
-          "rs_raw": 0.21105,
-          "z_rsr": 0.045,
-          "z_rsm": -0.063,
-          "z_trend": -0.194,
-          "factor_contrib": {
-            "base": 50.0,
-            "rsr_pts": 0.36,
-            "rsm_pts": -0.5,
-            "trend_pts": -0.78,
-            "raw_total": 49.08
-          },
-          "heatmap_score": 49.1,
-          "score_delta_5d": -14.3,
-          "score_delta_20d": -17.24,
-          "quadrant": "Weakening",
-          "conviction": null,
-          "rotation_nature": null,
-          "has_alert": false,
-          "alert": null,
-          "trail": [
-            {
-              "date": "2026-12-15",
-              "z_rsr": 0.917,
-              "z_rsm": 1.467,
-              "score": 73.3,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-16",
-              "z_rsr": 1.141,
-              "z_rsm": 1.319,
-              "score": 74.9,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-17",
-              "z_rsr": 1.4,
-              "z_rsm": 1.28,
-              "score": 77.5,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-18",
-              "z_rsr": 0.75,
-              "z_rsm": 1.084,
-              "score": 67.6,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-21",
-              "z_rsr": 0.54,
-              "z_rsm": 0.886,
-              "score": 63.4,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-22",
-              "z_rsr": 0.265,
-              "z_rsm": 0.808,
-              "score": 59.3,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-23",
-              "z_rsr": 0.333,
-              "z_rsm": 0.64,
-              "score": 58.6,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-24",
-              "z_rsr": 0.197,
-              "z_rsm": 0.435,
-              "score": 55.2,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-28",
-              "z_rsr": 0.013,
-              "z_rsm": 0.194,
-              "score": 50.8,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-29",
-              "z_rsr": 0.045,
-              "z_rsm": -0.063,
-              "score": 49.1,
-              "quadrant": "Weakening"
-            }
-          ],
-          "history_15d": [
-            {
-              "date": "2026-12-08",
-              "score": 72.2,
-              "rs_raw": 0.21824,
-              "z_rsr": 0.602,
-              "z_rsm": 1.829,
-              "z_trend": 0.682,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-09",
-              "score": 75.8,
-              "rs_raw": 0.22221,
-              "z_rsr": 0.89,
-              "z_rsm": 1.814,
-              "z_trend": 1.038,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-10",
-              "score": 74.4,
-              "rs_raw": 0.22316,
-              "z_rsr": 0.804,
-              "z_rsm": 1.771,
-              "z_trend": 0.938,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-11",
-              "score": 73.9,
-              "rs_raw": 0.22238,
-              "z_rsr": 0.828,
-              "z_rsm": 1.679,
-              "z_trend": 0.966,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-14",
-              "score": 73.9,
-              "rs_raw": 0.22425,
-              "z_rsr": 0.883,
-              "z_rsm": 1.588,
-              "z_trend": 1.03,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-15",
-              "score": 73.3,
-              "rs_raw": 0.22585,
-              "z_rsr": 0.917,
-              "z_rsm": 1.467,
-              "z_trend": 1.062,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-16",
-              "score": 74.9,
-              "rs_raw": 0.22554,
-              "z_rsr": 1.141,
-              "z_rsm": 1.319,
-              "z_trend": 1.306,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-17",
-              "score": 77.5,
-              "rs_raw": 0.22394,
-              "z_rsr": 1.4,
-              "z_rsm": 1.28,
-              "z_trend": 1.512,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-18",
-              "score": 67.6,
-              "rs_raw": 0.21781,
-              "z_rsr": 0.75,
-              "z_rsm": 1.084,
-              "z_trend": 0.736,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-21",
-              "score": 63.4,
-              "rs_raw": 0.21616,
-              "z_rsr": 0.54,
-              "z_rsm": 0.886,
-              "z_trend": 0.489,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-22",
-              "score": 59.3,
-              "rs_raw": 0.21339,
-              "z_rsr": 0.265,
-              "z_rsm": 0.808,
-              "z_trend": 0.185,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-23",
-              "score": 58.6,
-              "rs_raw": 0.21396,
-              "z_rsr": 0.333,
-              "z_rsm": 0.64,
-              "z_trend": 0.214,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-24",
-              "score": 55.2,
-              "rs_raw": 0.21229,
-              "z_rsr": 0.197,
-              "z_rsm": 0.435,
-              "z_trend": 0.031,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-28",
-              "score": 50.8,
-              "rs_raw": 0.21027,
-              "z_rsr": 0.013,
-              "z_rsm": 0.194,
-              "z_trend": -0.203,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-29",
-              "score": 49.1,
-              "rs_raw": 0.21105,
-              "z_rsr": 0.045,
-              "z_rsm": -0.063,
-              "z_trend": -0.194,
+              "z_trend": 0.158,
               "quadrant": "Weakening"
             }
           ]
@@ -2624,21 +2389,21 @@
           "name": "智能电网",
           "group": "前沿主题",
           "is_emerging": false,
-          "close_price": 161.13,
-          "rs_raw": 0.21829,
-          "z_rsr": -0.304,
-          "z_rsm": 0.17,
-          "z_trend": -0.012,
+          "close_price": 160.94,
+          "rs_raw": 0.2185,
+          "z_rsr": -0.27,
+          "z_rsm": 0.172,
+          "z_trend": 0.01,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -2.43,
-            "rsm_pts": 1.36,
-            "trend_pts": -0.05,
-            "raw_total": 48.88
+            "rsr_pts": -2.16,
+            "rsm_pts": 1.37,
+            "trend_pts": 0.04,
+            "raw_total": 49.25
           },
-          "heatmap_score": 48.9,
-          "score_delta_5d": 3.4,
-          "score_delta_20d": 11.49,
+          "heatmap_score": 49.3,
+          "score_delta_5d": 3.8,
+          "score_delta_20d": 11.87,
           "quadrant": "Improving",
           "conviction": "Watch",
           "rotation_nature": "Fundamental_Driven",
@@ -2710,9 +2475,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.304,
-              "z_rsm": 0.17,
-              "score": 48.9,
+              "z_rsr": -0.27,
+              "z_rsm": 0.172,
+              "score": 49.3,
               "quadrant": "Improving"
             }
           ],
@@ -2845,12 +2610,247 @@
             },
             {
               "date": "2026-12-29",
-              "score": 48.9,
-              "rs_raw": 0.21829,
-              "z_rsr": -0.304,
-              "z_rsm": 0.17,
-              "z_trend": -0.012,
+              "score": 49.3,
+              "rs_raw": 0.2185,
+              "z_rsr": -0.27,
+              "z_rsm": 0.172,
+              "z_trend": 0.01,
               "quadrant": "Improving"
+            }
+          ]
+        },
+        {
+          "symbol": "XBI",
+          "name": "生物科技",
+          "group": "细分主题",
+          "is_emerging": false,
+          "close_price": 155.09,
+          "rs_raw": 0.21056,
+          "z_rsr": -0.006,
+          "z_rsm": -0.069,
+          "z_trend": -0.238,
+          "factor_contrib": {
+            "base": 50.0,
+            "rsr_pts": -0.05,
+            "rsm_pts": -0.55,
+            "trend_pts": -0.95,
+            "raw_total": 48.45
+          },
+          "heatmap_score": 48.4,
+          "score_delta_5d": -14.9,
+          "score_delta_20d": -17.88,
+          "quadrant": "Lagging",
+          "conviction": null,
+          "rotation_nature": null,
+          "has_alert": false,
+          "alert": null,
+          "trail": [
+            {
+              "date": "2026-12-15",
+              "z_rsr": 0.917,
+              "z_rsm": 1.467,
+              "score": 73.3,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-16",
+              "z_rsr": 1.141,
+              "z_rsm": 1.319,
+              "score": 74.9,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-17",
+              "z_rsr": 1.4,
+              "z_rsm": 1.28,
+              "score": 77.5,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-18",
+              "z_rsr": 0.75,
+              "z_rsm": 1.084,
+              "score": 67.6,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-21",
+              "z_rsr": 0.54,
+              "z_rsm": 0.886,
+              "score": 63.4,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-22",
+              "z_rsr": 0.265,
+              "z_rsm": 0.808,
+              "score": 59.3,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-23",
+              "z_rsr": 0.333,
+              "z_rsm": 0.64,
+              "score": 58.6,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-24",
+              "z_rsr": 0.197,
+              "z_rsm": 0.435,
+              "score": 55.2,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-28",
+              "z_rsr": 0.013,
+              "z_rsm": 0.194,
+              "score": 50.8,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-29",
+              "z_rsr": -0.006,
+              "z_rsm": -0.069,
+              "score": 48.4,
+              "quadrant": "Lagging"
+            }
+          ],
+          "history_15d": [
+            {
+              "date": "2026-12-08",
+              "score": 72.2,
+              "rs_raw": 0.21824,
+              "z_rsr": 0.602,
+              "z_rsm": 1.829,
+              "z_trend": 0.682,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-09",
+              "score": 75.8,
+              "rs_raw": 0.22221,
+              "z_rsr": 0.89,
+              "z_rsm": 1.814,
+              "z_trend": 1.038,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-10",
+              "score": 74.4,
+              "rs_raw": 0.22316,
+              "z_rsr": 0.804,
+              "z_rsm": 1.771,
+              "z_trend": 0.938,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-11",
+              "score": 73.9,
+              "rs_raw": 0.22238,
+              "z_rsr": 0.828,
+              "z_rsm": 1.679,
+              "z_trend": 0.966,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-14",
+              "score": 73.9,
+              "rs_raw": 0.22425,
+              "z_rsr": 0.883,
+              "z_rsm": 1.588,
+              "z_trend": 1.03,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-15",
+              "score": 73.3,
+              "rs_raw": 0.22585,
+              "z_rsr": 0.917,
+              "z_rsm": 1.467,
+              "z_trend": 1.062,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-16",
+              "score": 74.9,
+              "rs_raw": 0.22554,
+              "z_rsr": 1.141,
+              "z_rsm": 1.319,
+              "z_trend": 1.306,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-17",
+              "score": 77.5,
+              "rs_raw": 0.22394,
+              "z_rsr": 1.4,
+              "z_rsm": 1.28,
+              "z_trend": 1.512,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-18",
+              "score": 67.6,
+              "rs_raw": 0.21781,
+              "z_rsr": 0.75,
+              "z_rsm": 1.084,
+              "z_trend": 0.736,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-21",
+              "score": 63.4,
+              "rs_raw": 0.21616,
+              "z_rsr": 0.54,
+              "z_rsm": 0.886,
+              "z_trend": 0.489,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-22",
+              "score": 59.3,
+              "rs_raw": 0.21339,
+              "z_rsr": 0.265,
+              "z_rsm": 0.808,
+              "z_trend": 0.185,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-23",
+              "score": 58.6,
+              "rs_raw": 0.21396,
+              "z_rsr": 0.333,
+              "z_rsm": 0.64,
+              "z_trend": 0.214,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-24",
+              "score": 55.2,
+              "rs_raw": 0.21229,
+              "z_rsr": 0.197,
+              "z_rsm": 0.435,
+              "z_trend": 0.031,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-28",
+              "score": 50.8,
+              "rs_raw": 0.21027,
+              "z_rsr": 0.013,
+              "z_rsm": 0.194,
+              "z_trend": -0.203,
+              "quadrant": "Leading"
+            },
+            {
+              "date": "2026-12-29",
+              "score": 48.4,
+              "rs_raw": 0.21056,
+              "z_rsr": -0.006,
+              "z_rsm": -0.069,
+              "z_trend": -0.238,
+              "quadrant": "Lagging"
             }
           ]
         },
@@ -2859,21 +2859,21 @@
           "name": "可选消费",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 118.68,
-          "rs_raw": 0.16078,
-          "z_rsr": 0.245,
-          "z_rsm": -0.546,
-          "z_trend": -0.038,
+          "close_price": 118.22,
+          "rs_raw": 0.16051,
+          "z_rsr": 0.196,
+          "z_rsm": -0.548,
+          "z_trend": -0.077,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 1.96,
-            "rsm_pts": -4.37,
-            "trend_pts": -0.15,
-            "raw_total": 47.44
+            "rsr_pts": 1.57,
+            "rsm_pts": -4.38,
+            "trend_pts": -0.31,
+            "raw_total": 46.88
           },
-          "heatmap_score": 47.4,
-          "score_delta_5d": -1.0,
-          "score_delta_20d": -23.47,
+          "heatmap_score": 46.9,
+          "score_delta_5d": -1.6,
+          "score_delta_20d": -24.03,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -2945,9 +2945,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 0.245,
-              "z_rsm": -0.546,
-              "score": 47.4,
+              "z_rsr": 0.196,
+              "z_rsm": -0.548,
+              "score": 46.9,
               "quadrant": "Weakening"
             }
           ],
@@ -3080,11 +3080,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 47.4,
-              "rs_raw": 0.16078,
-              "z_rsr": 0.245,
-              "z_rsm": -0.546,
-              "z_trend": -0.038,
+              "score": 46.9,
+              "rs_raw": 0.16051,
+              "z_rsr": 0.196,
+              "z_rsm": -0.548,
+              "z_trend": -0.077,
               "quadrant": "Weakening"
             }
           ]
@@ -3094,21 +3094,21 @@
           "name": "公用事业",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 43.47,
-          "rs_raw": 0.0589,
-          "z_rsr": 0.24,
-          "z_rsm": -0.634,
-          "z_trend": -0.029,
+          "close_price": 43.38,
+          "rs_raw": 0.05889,
+          "z_rsr": 0.224,
+          "z_rsm": -0.632,
+          "z_trend": -0.032,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": 1.92,
-            "rsm_pts": -5.07,
-            "trend_pts": -0.12,
-            "raw_total": 46.73
+            "rsr_pts": 1.79,
+            "rsm_pts": -5.05,
+            "trend_pts": -0.13,
+            "raw_total": 46.61
           },
-          "heatmap_score": 46.7,
-          "score_delta_5d": -1.4,
-          "score_delta_20d": -22.42,
+          "heatmap_score": 46.6,
+          "score_delta_5d": -1.5,
+          "score_delta_20d": -22.54,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -3180,9 +3180,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": 0.24,
-              "z_rsm": -0.634,
-              "score": 46.7,
+              "z_rsr": 0.224,
+              "z_rsm": -0.632,
+              "score": 46.6,
               "quadrant": "Weakening"
             }
           ],
@@ -3315,11 +3315,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 46.7,
-              "rs_raw": 0.0589,
-              "z_rsr": 0.24,
-              "z_rsm": -0.634,
-              "z_trend": -0.029,
+              "score": 46.6,
+              "rs_raw": 0.05889,
+              "z_rsr": 0.224,
+              "z_rsm": -0.632,
+              "z_trend": -0.032,
               "quadrant": "Weakening"
             }
           ]
@@ -3329,21 +3329,21 @@
           "name": "信息技术",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 167.08,
-          "rs_raw": 0.22636,
-          "z_rsr": -0.873,
-          "z_rsm": 0.416,
-          "z_trend": -0.499,
+          "close_price": 166.99,
+          "rs_raw": 0.22672,
+          "z_rsr": -0.799,
+          "z_rsm": 0.418,
+          "z_trend": -0.436,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -6.99,
-            "rsm_pts": 3.33,
-            "trend_pts": -2.0,
-            "raw_total": 44.34
+            "rsr_pts": -6.39,
+            "rsm_pts": 3.35,
+            "trend_pts": -1.75,
+            "raw_total": 45.21
           },
-          "heatmap_score": 44.3,
-          "score_delta_5d": 5.4,
-          "score_delta_20d": 21.21,
+          "heatmap_score": 45.2,
+          "score_delta_5d": 6.3,
+          "score_delta_20d": 22.08,
           "quadrant": "Improving",
           "conviction": "Watch",
           "rotation_nature": "Fundamental_Driven",
@@ -3415,9 +3415,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.873,
-              "z_rsm": 0.416,
-              "score": 44.3,
+              "z_rsr": -0.799,
+              "z_rsm": 0.418,
+              "score": 45.2,
               "quadrant": "Improving"
             }
           ],
@@ -3550,247 +3550,12 @@
             },
             {
               "date": "2026-12-29",
-              "score": 44.3,
-              "rs_raw": 0.22636,
-              "z_rsr": -0.873,
-              "z_rsm": 0.416,
-              "z_trend": -0.499,
+              "score": 45.2,
+              "rs_raw": 0.22672,
+              "z_rsr": -0.799,
+              "z_rsm": 0.418,
+              "z_trend": -0.436,
               "quadrant": "Improving"
-            }
-          ]
-        },
-        {
-          "symbol": "XLV",
-          "name": "医疗健康",
-          "group": "核心行业",
-          "is_emerging": false,
-          "close_price": 181.39,
-          "rs_raw": 0.24574,
-          "z_rsr": -0.008,
-          "z_rsm": -0.899,
-          "z_trend": -0.375,
-          "factor_contrib": {
-            "base": 50.0,
-            "rsr_pts": -0.06,
-            "rsm_pts": -7.19,
-            "trend_pts": -1.5,
-            "raw_total": 41.25
-          },
-          "heatmap_score": 41.2,
-          "score_delta_5d": -1.9,
-          "score_delta_20d": -25.85,
-          "quadrant": "Lagging",
-          "conviction": "Watch",
-          "rotation_nature": "Technical_Flow_Only",
-          "has_alert": false,
-          "alert": null,
-          "trail": [
-            {
-              "date": "2026-12-15",
-              "z_rsr": 0.52,
-              "z_rsm": -0.369,
-              "score": 52.6,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-16",
-              "z_rsr": 0.525,
-              "z_rsm": -0.369,
-              "score": 52.4,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-17",
-              "z_rsr": 0.243,
-              "z_rsm": -0.332,
-              "score": 48.8,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-18",
-              "z_rsr": -0.029,
-              "z_rsm": -0.409,
-              "score": 44.9,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-21",
-              "z_rsr": -0.083,
-              "z_rsm": -0.552,
-              "score": 43.1,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-22",
-              "z_rsr": 0.029,
-              "z_rsm": -0.69,
-              "score": 43.3,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-23",
-              "z_rsr": -0.013,
-              "z_rsm": -0.737,
-              "score": 42.3,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-24",
-              "z_rsr": 0.028,
-              "z_rsm": -0.81,
-              "score": 42.3,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-28",
-              "z_rsr": 0.053,
-              "z_rsm": -0.863,
-              "score": 42.2,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-29",
-              "z_rsr": -0.008,
-              "z_rsm": -0.899,
-              "score": 41.2,
-              "quadrant": "Lagging"
-            }
-          ],
-          "history_15d": [
-            {
-              "date": "2026-12-08",
-              "score": 60.9,
-              "rs_raw": 0.25534,
-              "z_rsr": 0.832,
-              "z_rsm": 0.172,
-              "z_trend": 0.719,
-              "quadrant": "Leading"
-            },
-            {
-              "date": "2026-12-09",
-              "score": 57.1,
-              "rs_raw": 0.25342,
-              "z_rsr": 0.695,
-              "z_rsm": -0.087,
-              "z_trend": 0.553,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-10",
-              "score": 54.9,
-              "rs_raw": 0.25516,
-              "z_rsr": 0.658,
-              "z_rsm": -0.313,
-              "z_trend": 0.536,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-11",
-              "score": 53.7,
-              "rs_raw": 0.25425,
-              "z_rsr": 0.649,
-              "z_rsm": -0.433,
-              "z_trend": 0.503,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-14",
-              "score": 53.5,
-              "rs_raw": 0.2556,
-              "z_rsr": 0.642,
-              "z_rsm": -0.447,
-              "z_trend": 0.497,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-15",
-              "score": 52.6,
-              "rs_raw": 0.25525,
-              "z_rsr": 0.52,
-              "z_rsm": -0.369,
-              "z_trend": 0.343,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-16",
-              "score": 52.4,
-              "rs_raw": 0.25311,
-              "z_rsr": 0.525,
-              "z_rsm": -0.369,
-              "z_trend": 0.296,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-17",
-              "score": 48.8,
-              "rs_raw": 0.24705,
-              "z_rsr": 0.243,
-              "z_rsm": -0.332,
-              "z_trend": -0.115,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-18",
-              "score": 44.9,
-              "rs_raw": 0.24378,
-              "z_rsr": -0.029,
-              "z_rsm": -0.409,
-              "z_trend": -0.401,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-21",
-              "score": 43.1,
-              "rs_raw": 0.24342,
-              "z_rsr": -0.083,
-              "z_rsm": -0.552,
-              "z_trend": -0.444,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-22",
-              "score": 43.3,
-              "rs_raw": 0.24501,
-              "z_rsr": 0.029,
-              "z_rsm": -0.69,
-              "z_trend": -0.342,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-23",
-              "score": 42.3,
-              "rs_raw": 0.24476,
-              "z_rsr": -0.013,
-              "z_rsm": -0.737,
-              "z_trend": -0.416,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-24",
-              "score": 42.3,
-              "rs_raw": 0.24517,
-              "z_rsr": 0.028,
-              "z_rsm": -0.81,
-              "z_trend": -0.361,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-28",
-              "score": 42.2,
-              "rs_raw": 0.24554,
-              "z_rsr": 0.053,
-              "z_rsm": -0.863,
-              "z_trend": -0.335,
-              "quadrant": "Weakening"
-            },
-            {
-              "date": "2026-12-29",
-              "score": 41.2,
-              "rs_raw": 0.24574,
-              "z_rsr": -0.008,
-              "z_rsm": -0.899,
-              "z_trend": -0.375,
-              "quadrant": "Lagging"
             }
           ]
         },
@@ -3799,21 +3564,21 @@
           "name": "20年+美债",
           "group": "宏观避险",
           "is_emerging": false,
-          "close_price": 79.39,
-          "rs_raw": 0.10756,
-          "z_rsr": -0.335,
-          "z_rsm": -0.448,
-          "z_trend": -0.634,
+          "close_price": 79.45,
+          "rs_raw": 0.10787,
+          "z_rsr": -0.259,
+          "z_rsm": -0.438,
+          "z_trend": -0.535,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -2.68,
-            "rsm_pts": -3.58,
-            "trend_pts": -2.54,
-            "raw_total": 41.2
+            "rsr_pts": -2.08,
+            "rsm_pts": -3.5,
+            "trend_pts": -2.14,
+            "raw_total": 42.28
           },
-          "heatmap_score": 41.2,
-          "score_delta_5d": -13.5,
-          "score_delta_20d": -23.86,
+          "heatmap_score": 42.3,
+          "score_delta_5d": -12.4,
+          "score_delta_20d": -22.77,
           "quadrant": "Lagging",
           "conviction": "Bearish",
           "rotation_nature": "Fundamental_Driven",
@@ -3889,9 +3654,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.335,
-              "z_rsm": -0.448,
-              "score": 41.2,
+              "z_rsr": -0.259,
+              "z_rsm": -0.438,
+              "score": 42.3,
               "quadrant": "Lagging"
             }
           ],
@@ -4024,247 +3789,247 @@
             },
             {
               "date": "2026-12-29",
-              "score": 41.2,
-              "rs_raw": 0.10756,
-              "z_rsr": -0.335,
-              "z_rsm": -0.448,
-              "z_trend": -0.634,
+              "score": 42.3,
+              "rs_raw": 0.10787,
+              "z_rsr": -0.259,
+              "z_rsm": -0.438,
+              "z_trend": -0.535,
               "quadrant": "Lagging"
             }
           ]
         },
         {
-          "symbol": "XLF",
-          "name": "金融",
+          "symbol": "XLV",
+          "name": "医疗健康",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 56.04,
-          "rs_raw": 0.07593,
-          "z_rsr": -0.102,
-          "z_rsm": -0.976,
-          "z_trend": -0.362,
+          "close_price": 181.36,
+          "rs_raw": 0.24623,
+          "z_rsr": 0.034,
+          "z_rsm": -0.889,
+          "z_trend": -0.31,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -0.81,
-            "rsm_pts": -7.81,
-            "trend_pts": -1.45,
-            "raw_total": 39.93
+            "rsr_pts": 0.27,
+            "rsm_pts": -7.12,
+            "trend_pts": -1.24,
+            "raw_total": 41.91
           },
-          "heatmap_score": 39.9,
-          "score_delta_5d": 2.2,
-          "score_delta_20d": -22.61,
-          "quadrant": "Lagging",
-          "conviction": null,
-          "rotation_nature": null,
+          "heatmap_score": 41.9,
+          "score_delta_5d": -1.2,
+          "score_delta_20d": -25.18,
+          "quadrant": "Weakening",
+          "conviction": "Watch",
+          "rotation_nature": "Technical_Flow_Only",
           "has_alert": false,
           "alert": null,
           "trail": [
             {
               "date": "2026-12-15",
-              "z_rsr": -0.084,
-              "z_rsm": -0.858,
-              "score": 41.4,
-              "quadrant": "Lagging"
+              "z_rsr": 0.52,
+              "z_rsm": -0.369,
+              "score": 52.6,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-16",
-              "z_rsr": -0.08,
-              "z_rsm": -0.938,
-              "score": 40.6,
-              "quadrant": "Lagging"
+              "z_rsr": 0.525,
+              "z_rsm": -0.369,
+              "score": 52.4,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-17",
-              "z_rsr": -0.211,
-              "z_rsm": -0.95,
-              "score": 38.7,
-              "quadrant": "Lagging"
+              "z_rsr": 0.243,
+              "z_rsm": -0.332,
+              "score": 48.8,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-18",
-              "z_rsr": -0.218,
-              "z_rsm": -0.97,
-              "score": 38.5,
+              "z_rsr": -0.029,
+              "z_rsm": -0.409,
+              "score": 44.9,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-21",
-              "z_rsr": -0.241,
-              "z_rsm": -1.035,
-              "score": 37.8,
+              "z_rsr": -0.083,
+              "z_rsm": -0.552,
+              "score": 43.1,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-22",
-              "z_rsr": -0.065,
-              "z_rsm": -1.119,
-              "score": 39.2,
-              "quadrant": "Lagging"
+              "z_rsr": 0.029,
+              "z_rsm": -0.69,
+              "score": 43.3,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-23",
-              "z_rsr": -0.145,
-              "z_rsm": -1.118,
-              "score": 38.2,
+              "z_rsr": -0.013,
+              "z_rsm": -0.737,
+              "score": 42.3,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-24",
-              "z_rsr": -0.077,
-              "z_rsm": -1.111,
-              "score": 39.1,
-              "quadrant": "Lagging"
+              "z_rsr": 0.028,
+              "z_rsm": -0.81,
+              "score": 42.3,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-28",
-              "z_rsr": -0.075,
-              "z_rsm": -1.068,
-              "score": 39.4,
-              "quadrant": "Lagging"
+              "z_rsr": 0.053,
+              "z_rsm": -0.863,
+              "score": 42.2,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.102,
-              "z_rsm": -0.976,
-              "score": 39.9,
-              "quadrant": "Lagging"
+              "z_rsr": 0.034,
+              "z_rsm": -0.889,
+              "score": 41.9,
+              "quadrant": "Weakening"
             }
           ],
           "history_15d": [
             {
               "date": "2026-12-08",
-              "score": 53.8,
-              "rs_raw": 0.07777,
-              "z_rsr": 0.346,
-              "z_rsm": -0.014,
-              "z_trend": 0.295,
-              "quadrant": "Weakening"
+              "score": 60.9,
+              "rs_raw": 0.25534,
+              "z_rsr": 0.832,
+              "z_rsm": 0.172,
+              "z_trend": 0.719,
+              "quadrant": "Leading"
             },
             {
               "date": "2026-12-09",
-              "score": 50.7,
-              "rs_raw": 0.0775,
-              "z_rsr": 0.245,
-              "z_rsm": -0.23,
-              "z_trend": 0.155,
+              "score": 57.1,
+              "rs_raw": 0.25342,
+              "z_rsr": 0.695,
+              "z_rsm": -0.087,
+              "z_trend": 0.553,
               "quadrant": "Weakening"
             },
             {
               "date": "2026-12-10",
-              "score": 48.5,
-              "rs_raw": 0.07766,
-              "z_rsr": 0.217,
-              "z_rsm": -0.473,
-              "z_trend": 0.125,
+              "score": 54.9,
+              "rs_raw": 0.25516,
+              "z_rsr": 0.658,
+              "z_rsm": -0.313,
+              "z_trend": 0.536,
               "quadrant": "Weakening"
             },
             {
               "date": "2026-12-11",
-              "score": 45.4,
-              "rs_raw": 0.07696,
-              "z_rsr": 0.107,
-              "z_rsm": -0.674,
-              "z_trend": -0.026,
+              "score": 53.7,
+              "rs_raw": 0.25425,
+              "z_rsr": 0.649,
+              "z_rsm": -0.433,
+              "z_trend": 0.503,
               "quadrant": "Weakening"
             },
             {
               "date": "2026-12-14",
-              "score": 43.5,
-              "rs_raw": 0.07689,
-              "z_rsr": 0.046,
-              "z_rsm": -0.803,
-              "z_trend": -0.106,
+              "score": 53.5,
+              "rs_raw": 0.2556,
+              "z_rsr": 0.642,
+              "z_rsm": -0.447,
+              "z_trend": 0.497,
               "quadrant": "Weakening"
             },
             {
               "date": "2026-12-15",
-              "score": 41.4,
-              "rs_raw": 0.07665,
-              "z_rsr": -0.084,
-              "z_rsm": -0.858,
-              "z_trend": -0.271,
-              "quadrant": "Lagging"
+              "score": 52.6,
+              "rs_raw": 0.25525,
+              "z_rsr": 0.52,
+              "z_rsm": -0.369,
+              "z_trend": 0.343,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-16",
-              "score": 40.6,
-              "rs_raw": 0.07633,
-              "z_rsr": -0.08,
-              "z_rsm": -0.938,
-              "z_trend": -0.311,
-              "quadrant": "Lagging"
+              "score": 52.4,
+              "rs_raw": 0.25311,
+              "z_rsr": 0.525,
+              "z_rsm": -0.369,
+              "z_trend": 0.296,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-17",
-              "score": 38.7,
-              "rs_raw": 0.07539,
-              "z_rsr": -0.211,
-              "z_rsm": -0.95,
-              "z_trend": -0.51,
-              "quadrant": "Lagging"
+              "score": 48.8,
+              "rs_raw": 0.24705,
+              "z_rsr": 0.243,
+              "z_rsm": -0.332,
+              "z_trend": -0.115,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-18",
-              "score": 38.5,
-              "rs_raw": 0.0752,
-              "z_rsr": -0.218,
-              "z_rsm": -0.97,
-              "z_trend": -0.497,
+              "score": 44.9,
+              "rs_raw": 0.24378,
+              "z_rsr": -0.029,
+              "z_rsm": -0.409,
+              "z_trend": -0.401,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-21",
-              "score": 37.8,
-              "rs_raw": 0.07512,
-              "z_rsr": -0.241,
-              "z_rsm": -1.035,
-              "z_trend": -0.509,
+              "score": 43.1,
+              "rs_raw": 0.24342,
+              "z_rsr": -0.083,
+              "z_rsm": -0.552,
+              "z_trend": -0.444,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-22",
-              "score": 39.2,
-              "rs_raw": 0.07582,
-              "z_rsr": -0.065,
-              "z_rsm": -1.119,
-              "z_trend": -0.332,
-              "quadrant": "Lagging"
+              "score": 43.3,
+              "rs_raw": 0.24501,
+              "z_rsr": 0.029,
+              "z_rsm": -0.69,
+              "z_trend": -0.342,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-23",
-              "score": 38.2,
-              "rs_raw": 0.0756,
-              "z_rsr": -0.145,
-              "z_rsm": -1.118,
-              "z_trend": -0.431,
+              "score": 42.3,
+              "rs_raw": 0.24476,
+              "z_rsr": -0.013,
+              "z_rsm": -0.737,
+              "z_trend": -0.416,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-24",
-              "score": 39.1,
-              "rs_raw": 0.07579,
-              "z_rsr": -0.077,
-              "z_rsm": -1.111,
-              "z_trend": -0.349,
-              "quadrant": "Lagging"
+              "score": 42.3,
+              "rs_raw": 0.24517,
+              "z_rsr": 0.028,
+              "z_rsm": -0.81,
+              "z_trend": -0.361,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-28",
-              "score": 39.4,
-              "rs_raw": 0.07579,
-              "z_rsr": -0.075,
-              "z_rsm": -1.068,
-              "z_trend": -0.353,
-              "quadrant": "Lagging"
+              "score": 42.2,
+              "rs_raw": 0.24554,
+              "z_rsr": 0.053,
+              "z_rsm": -0.863,
+              "z_trend": -0.335,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-29",
-              "score": 39.9,
-              "rs_raw": 0.07593,
-              "z_rsr": -0.102,
-              "z_rsm": -0.976,
-              "z_trend": -0.362,
-              "quadrant": "Lagging"
+              "score": 41.9,
+              "rs_raw": 0.24623,
+              "z_rsr": 0.034,
+              "z_rsm": -0.889,
+              "z_trend": -0.31,
+              "quadrant": "Weakening"
             }
           ]
         },
@@ -4273,21 +4038,21 @@
           "name": "半导体",
           "group": "细分主题",
           "is_emerging": false,
-          "close_price": 141.26,
-          "rs_raw": 0.19138,
-          "z_rsr": -1.657,
-          "z_rsm": 0.91,
-          "z_trend": -1.037,
+          "close_price": 140.94,
+          "rs_raw": 0.19135,
+          "z_rsr": -1.578,
+          "z_rsm": 0.906,
+          "z_trend": -0.985,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -13.25,
-            "rsm_pts": 7.28,
-            "trend_pts": -4.15,
-            "raw_total": 39.88
+            "rsr_pts": -12.63,
+            "rsm_pts": 7.25,
+            "trend_pts": -3.94,
+            "raw_total": 40.68
           },
-          "heatmap_score": 39.9,
-          "score_delta_5d": 2.8,
-          "score_delta_20d": 32.18,
+          "heatmap_score": 40.7,
+          "score_delta_5d": 3.6,
+          "score_delta_20d": 32.98,
           "quadrant": "Improving",
           "conviction": "Watch",
           "rotation_nature": "Fundamental_Driven",
@@ -4359,9 +4124,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -1.657,
-              "z_rsm": 0.91,
-              "score": 39.9,
+              "z_rsr": -1.578,
+              "z_rsm": 0.906,
+              "score": 40.7,
               "quadrant": "Improving"
             }
           ],
@@ -4494,251 +4259,247 @@
             },
             {
               "date": "2026-12-29",
-              "score": 39.9,
-              "rs_raw": 0.19138,
-              "z_rsr": -1.657,
-              "z_rsm": 0.91,
-              "z_trend": -1.037,
+              "score": 40.7,
+              "rs_raw": 0.19135,
+              "z_rsr": -1.578,
+              "z_rsm": 0.906,
+              "z_trend": -0.985,
               "quadrant": "Improving"
             }
           ]
         },
         {
-          "symbol": "URA",
-          "name": "核电铀矿",
-          "group": "前沿主题",
+          "symbol": "XLF",
+          "name": "金融",
+          "group": "核心行业",
           "is_emerging": false,
-          "close_price": 30.8,
-          "rs_raw": 0.04173,
-          "z_rsr": -1.264,
-          "z_rsm": 0.311,
-          "z_trend": -0.733,
+          "close_price": 55.92,
+          "rs_raw": 0.07592,
+          "z_rsr": -0.099,
+          "z_rsm": -0.972,
+          "z_trend": -0.345,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -10.11,
-            "rsm_pts": 2.49,
-            "trend_pts": -2.93,
-            "raw_total": 39.45
+            "rsr_pts": -0.8,
+            "rsm_pts": -7.77,
+            "trend_pts": -1.38,
+            "raw_total": 40.05
           },
-          "heatmap_score": 39.4,
-          "score_delta_5d": 13.5,
-          "score_delta_20d": 35.57,
-          "quadrant": "Improving",
-          "conviction": "Watch",
-          "rotation_nature": "Fundamental_Driven",
-          "has_alert": true,
-          "alert": {
-            "trigger_type": "QUADRANT_SHIFT",
-            "detail": "QUADRANT_SHIFT: Lagging->Improving (2d confirmed) [KEY]",
-            "ai_processed": 1
-          },
+          "heatmap_score": 40.1,
+          "score_delta_5d": 2.3,
+          "score_delta_20d": -22.49,
+          "quadrant": "Lagging",
+          "conviction": null,
+          "rotation_nature": null,
+          "has_alert": false,
+          "alert": null,
           "trail": [
             {
               "date": "2026-12-15",
-              "z_rsr": -1.739,
-              "z_rsm": -0.951,
-              "score": 22.5,
+              "z_rsr": -0.084,
+              "z_rsm": -0.858,
+              "score": 41.4,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-16",
-              "z_rsr": -1.986,
-              "z_rsm": -0.904,
-              "score": 20.1,
+              "z_rsr": -0.08,
+              "z_rsm": -0.938,
+              "score": 40.6,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-17",
-              "z_rsr": -1.859,
-              "z_rsm": -0.908,
-              "score": 22.6,
+              "z_rsr": -0.211,
+              "z_rsm": -0.95,
+              "score": 38.7,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-18",
-              "z_rsr": -1.793,
-              "z_rsm": -0.816,
-              "score": 24.1,
+              "z_rsr": -0.218,
+              "z_rsm": -0.97,
+              "score": 38.5,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-21",
-              "z_rsr": -1.753,
-              "z_rsm": -0.645,
-              "score": 25.9,
+              "z_rsr": -0.241,
+              "z_rsm": -1.035,
+              "score": 37.8,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-22",
-              "z_rsr": -1.714,
-              "z_rsm": -0.453,
-              "score": 27.6,
+              "z_rsr": -0.065,
+              "z_rsm": -1.119,
+              "score": 39.2,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-23",
-              "z_rsr": -1.546,
-              "z_rsm": -0.292,
-              "score": 31.2,
+              "z_rsr": -0.145,
+              "z_rsm": -1.118,
+              "score": 38.2,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-24",
-              "z_rsr": -1.463,
-              "z_rsm": -0.014,
-              "score": 34.4,
+              "z_rsr": -0.077,
+              "z_rsm": -1.111,
+              "score": 39.1,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-28",
-              "z_rsr": -1.571,
-              "z_rsm": 0.17,
-              "score": 34.5,
-              "quadrant": "Improving"
+              "z_rsr": -0.075,
+              "z_rsm": -1.068,
+              "score": 39.4,
+              "quadrant": "Lagging"
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -1.264,
-              "z_rsm": 0.311,
-              "score": 39.4,
-              "quadrant": "Improving"
+              "z_rsr": -0.099,
+              "z_rsm": -0.972,
+              "score": 40.1,
+              "quadrant": "Lagging"
             }
           ],
           "history_15d": [
             {
               "date": "2026-12-08",
-              "score": 11.6,
-              "rs_raw": 0.04115,
-              "z_rsr": -1.991,
-              "z_rsm": -1.917,
-              "z_trend": -1.781,
-              "quadrant": "Lagging"
+              "score": 53.8,
+              "rs_raw": 0.07777,
+              "z_rsr": 0.346,
+              "z_rsm": -0.014,
+              "z_trend": 0.295,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-09",
-              "score": 12.3,
-              "rs_raw": 0.04163,
-              "z_rsr": -2.097,
-              "z_rsm": -1.679,
-              "z_trend": -1.874,
-              "quadrant": "Lagging"
+              "score": 50.7,
+              "rs_raw": 0.0775,
+              "z_rsr": 0.245,
+              "z_rsm": -0.23,
+              "z_trend": 0.155,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-10",
-              "score": 14.5,
-              "rs_raw": 0.0406,
-              "z_rsr": -2.095,
-              "z_rsm": -1.377,
-              "z_trend": -1.928,
-              "quadrant": "Lagging"
+              "score": 48.5,
+              "rs_raw": 0.07766,
+              "z_rsr": 0.217,
+              "z_rsm": -0.473,
+              "z_trend": 0.125,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-11",
-              "score": 16.1,
-              "rs_raw": 0.04078,
-              "z_rsr": -2.113,
-              "z_rsm": -1.159,
-              "z_trend": -1.923,
-              "quadrant": "Lagging"
+              "score": 45.4,
+              "rs_raw": 0.07696,
+              "z_rsr": 0.107,
+              "z_rsm": -0.674,
+              "z_trend": -0.026,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-14",
-              "score": 20.5,
-              "rs_raw": 0.04131,
-              "z_rsr": -1.843,
-              "z_rsm": -1.028,
-              "z_trend": -1.625,
-              "quadrant": "Lagging"
+              "score": 43.5,
+              "rs_raw": 0.07689,
+              "z_rsr": 0.046,
+              "z_rsm": -0.803,
+              "z_trend": -0.106,
+              "quadrant": "Weakening"
             },
             {
               "date": "2026-12-15",
-              "score": 22.5,
-              "rs_raw": 0.04169,
-              "z_rsr": -1.739,
-              "z_rsm": -0.951,
-              "z_trend": -1.489,
+              "score": 41.4,
+              "rs_raw": 0.07665,
+              "z_rsr": -0.084,
+              "z_rsm": -0.858,
+              "z_trend": -0.271,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-16",
-              "score": 20.1,
-              "rs_raw": 0.04129,
-              "z_rsr": -1.986,
-              "z_rsm": -0.904,
-              "z_trend": -1.706,
+              "score": 40.6,
+              "rs_raw": 0.07633,
+              "z_rsr": -0.08,
+              "z_rsm": -0.938,
+              "z_trend": -0.311,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-17",
-              "score": 22.6,
-              "rs_raw": 0.04198,
-              "z_rsr": -1.859,
-              "z_rsm": -0.908,
-              "z_trend": -1.327,
+              "score": 38.7,
+              "rs_raw": 0.07539,
+              "z_rsr": -0.211,
+              "z_rsm": -0.95,
+              "z_trend": -0.51,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-18",
-              "score": 24.1,
-              "rs_raw": 0.04164,
-              "z_rsr": -1.793,
-              "z_rsm": -0.816,
-              "z_trend": -1.258,
+              "score": 38.5,
+              "rs_raw": 0.0752,
+              "z_rsr": -0.218,
+              "z_rsm": -0.97,
+              "z_trend": -0.497,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-21",
-              "score": 25.9,
-              "rs_raw": 0.04137,
-              "z_rsr": -1.753,
-              "z_rsm": -0.645,
-              "z_trend": -1.223,
+              "score": 37.8,
+              "rs_raw": 0.07512,
+              "z_rsr": -0.241,
+              "z_rsm": -1.035,
+              "z_trend": -0.509,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-22",
-              "score": 27.6,
-              "rs_raw": 0.04121,
-              "z_rsr": -1.714,
-              "z_rsm": -0.453,
-              "z_trend": -1.257,
+              "score": 39.2,
+              "rs_raw": 0.07582,
+              "z_rsr": -0.065,
+              "z_rsm": -1.119,
+              "z_trend": -0.332,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-23",
-              "score": 31.2,
-              "rs_raw": 0.04157,
-              "z_rsr": -1.546,
-              "z_rsm": -0.292,
-              "z_trend": -1.019,
+              "score": 38.2,
+              "rs_raw": 0.0756,
+              "z_rsr": -0.145,
+              "z_rsm": -1.118,
+              "z_trend": -0.431,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-24",
-              "score": 34.4,
-              "rs_raw": 0.04149,
-              "z_rsr": -1.463,
-              "z_rsm": -0.014,
-              "z_trend": -0.958,
+              "score": 39.1,
+              "rs_raw": 0.07579,
+              "z_rsr": -0.077,
+              "z_rsm": -1.111,
+              "z_trend": -0.349,
               "quadrant": "Lagging"
             },
             {
               "date": "2026-12-28",
-              "score": 34.5,
-              "rs_raw": 0.04119,
-              "z_rsr": -1.571,
-              "z_rsm": 0.17,
-              "z_trend": -1.077,
-              "quadrant": "Improving"
+              "score": 39.4,
+              "rs_raw": 0.07579,
+              "z_rsr": -0.075,
+              "z_rsm": -1.068,
+              "z_trend": -0.353,
+              "quadrant": "Lagging"
             },
             {
               "date": "2026-12-29",
-              "score": 39.4,
-              "rs_raw": 0.04173,
-              "z_rsr": -1.264,
-              "z_rsm": 0.311,
-              "z_trend": -0.733,
-              "quadrant": "Improving"
+              "score": 40.1,
+              "rs_raw": 0.07592,
+              "z_rsr": -0.099,
+              "z_rsm": -0.972,
+              "z_trend": -0.345,
+              "quadrant": "Lagging"
             }
           ]
         },
@@ -4747,22 +4508,22 @@
           "name": "必需消费",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 88.96,
-          "rs_raw": 0.12052,
-          "z_rsr": -0.023,
-          "z_rsm": -1.141,
-          "z_trend": -0.409,
+          "close_price": 88.92,
+          "rs_raw": 0.12072,
+          "z_rsr": 0.013,
+          "z_rsm": -1.13,
+          "z_trend": -0.349,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -0.18,
-            "rsm_pts": -9.12,
-            "trend_pts": -1.64,
-            "raw_total": 39.06
+            "rsr_pts": 0.1,
+            "rsm_pts": -9.04,
+            "trend_pts": -1.4,
+            "raw_total": 39.66
           },
-          "heatmap_score": 39.1,
-          "score_delta_5d": -4.5,
-          "score_delta_20d": -35.29,
-          "quadrant": "Lagging",
+          "heatmap_score": 39.7,
+          "score_delta_5d": -3.9,
+          "score_delta_20d": -34.68,
+          "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
           "has_alert": false,
@@ -4833,10 +4594,10 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.023,
-              "z_rsm": -1.141,
-              "score": 39.1,
-              "quadrant": "Lagging"
+              "z_rsr": 0.013,
+              "z_rsm": -1.13,
+              "score": 39.7,
+              "quadrant": "Weakening"
             }
           ],
           "history_15d": [
@@ -4968,251 +4729,12 @@
             },
             {
               "date": "2026-12-29",
-              "score": 39.1,
-              "rs_raw": 0.12052,
-              "z_rsr": -0.023,
-              "z_rsm": -1.141,
-              "z_trend": -0.409,
-              "quadrant": "Lagging"
-            }
-          ]
-        },
-        {
-          "symbol": "XME",
-          "name": "金属矿业",
-          "group": "细分主题",
-          "is_emerging": false,
-          "close_price": 90.9,
-          "rs_raw": 0.12315,
-          "z_rsr": -0.705,
-          "z_rsm": -0.504,
-          "z_trend": -0.385,
-          "factor_contrib": {
-            "base": 50.0,
-            "rsr_pts": -5.64,
-            "rsm_pts": -4.03,
-            "trend_pts": -1.54,
-            "raw_total": 38.79
-          },
-          "heatmap_score": 38.8,
-          "score_delta_5d": 17.6,
-          "score_delta_20d": 16.92,
-          "quadrant": "Lagging",
-          "conviction": "Watch",
-          "rotation_nature": "Fundamental_Driven",
-          "has_alert": true,
-          "alert": {
-            "trigger_type": "SCORE_SURGE",
-            "detail": "SCORE_SURGE: 5d_delta=+17.63 (score=38.79)",
-            "ai_processed": 1
-          },
-          "trail": [
-            {
-              "date": "2026-12-15",
-              "z_rsr": -1.693,
-              "z_rsm": -1.056,
-              "score": 21.2,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-16",
-              "z_rsr": -1.981,
-              "z_rsm": -1.134,
-              "score": 16.9,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-17",
-              "z_rsr": -2.309,
-              "z_rsm": -1.271,
-              "score": 12.3,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-18",
-              "z_rsr": -1.748,
-              "z_rsm": -1.416,
-              "score": 18.3,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-21",
-              "z_rsr": -1.533,
-              "z_rsm": -1.406,
-              "score": 21.2,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-22",
-              "z_rsr": -1.221,
-              "z_rsm": -1.298,
-              "score": 25.7,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-23",
-              "z_rsr": -1.064,
-              "z_rsm": -1.229,
-              "score": 28.4,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-24",
-              "z_rsr": -1.05,
-              "z_rsm": -1.016,
-              "score": 30.3,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-28",
-              "z_rsr": -0.873,
-              "z_rsm": -0.792,
-              "score": 34.3,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-29",
-              "z_rsr": -0.705,
-              "z_rsm": -0.504,
-              "score": 38.8,
-              "quadrant": "Lagging"
-            }
-          ],
-          "history_15d": [
-            {
-              "date": "2026-12-08",
-              "score": 24.4,
-              "rs_raw": 0.12112,
-              "z_rsr": -1.338,
-              "z_rsm": -1.231,
-              "z_trend": -1.262,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-09",
-              "score": 27.8,
-              "rs_raw": 0.1242,
-              "z_rsr": -1.171,
-              "z_rsm": -1.065,
-              "z_trend": -1.07,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-10",
-              "score": 25.2,
-              "rs_raw": 0.12026,
-              "z_rsr": -1.426,
-              "z_rsm": -0.979,
-              "z_trend": -1.4,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-11",
-              "score": 23.8,
-              "rs_raw": 0.11968,
-              "z_rsr": -1.541,
-              "z_rsm": -0.962,
-              "z_trend": -1.534,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-14",
-              "score": 22.4,
-              "rs_raw": 0.11838,
-              "z_rsr": -1.633,
-              "z_rsm": -0.99,
-              "z_trend": -1.658,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-15",
-              "score": 21.2,
-              "rs_raw": 0.11824,
-              "z_rsr": -1.693,
-              "z_rsm": -1.056,
-              "z_trend": -1.713,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-16",
-              "score": 16.9,
-              "rs_raw": 0.11701,
-              "z_rsr": -1.981,
-              "z_rsm": -1.134,
-              "z_trend": -2.035,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-17",
-              "score": 12.3,
-              "rs_raw": 0.11647,
-              "z_rsr": -2.309,
-              "z_rsm": -1.271,
-              "z_trend": -2.261,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-18",
-              "score": 18.3,
-              "rs_raw": 0.11858,
-              "z_rsr": -1.748,
-              "z_rsm": -1.416,
-              "z_trend": -1.589,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-21",
-              "score": 21.2,
-              "rs_raw": 0.1191,
-              "z_rsr": -1.533,
-              "z_rsm": -1.406,
-              "z_trend": -1.332,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-22",
-              "score": 25.7,
-              "rs_raw": 0.12064,
-              "z_rsr": -1.221,
-              "z_rsm": -1.298,
-              "z_trend": -1.034,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-23",
-              "score": 28.4,
-              "rs_raw": 0.1217,
-              "z_rsr": -1.064,
-              "z_rsm": -1.229,
-              "z_trend": -0.811,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-24",
-              "score": 30.3,
-              "rs_raw": 0.1213,
-              "z_rsr": -1.05,
-              "z_rsm": -1.016,
-              "z_trend": -0.801,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-28",
-              "score": 34.3,
-              "rs_raw": 0.12219,
-              "z_rsr": -0.873,
-              "z_rsm": -0.792,
-              "z_trend": -0.585,
-              "quadrant": "Lagging"
-            },
-            {
-              "date": "2026-12-29",
-              "score": 38.8,
-              "rs_raw": 0.12315,
-              "z_rsr": -0.705,
-              "z_rsm": -0.504,
-              "z_trend": -0.385,
-              "quadrant": "Lagging"
+              "score": 39.7,
+              "rs_raw": 0.12072,
+              "z_rsr": 0.013,
+              "z_rsm": -1.13,
+              "z_trend": -0.349,
+              "quadrant": "Weakening"
             }
           ]
         },
@@ -5221,21 +4743,21 @@
           "name": "能源",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 62.85,
-          "rs_raw": 0.08515,
-          "z_rsr": -0.321,
-          "z_rsm": -0.929,
-          "z_trend": -0.354,
+          "close_price": 62.78,
+          "rs_raw": 0.08523,
+          "z_rsr": -0.285,
+          "z_rsm": -0.921,
+          "z_trend": -0.312,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -2.57,
-            "rsm_pts": -7.43,
-            "trend_pts": -1.42,
-            "raw_total": 38.58
+            "rsr_pts": -2.28,
+            "rsm_pts": -7.37,
+            "trend_pts": -1.25,
+            "raw_total": 39.1
           },
-          "heatmap_score": 38.6,
-          "score_delta_5d": 7.4,
-          "score_delta_20d": -5.07,
+          "heatmap_score": 39.1,
+          "score_delta_5d": 7.9,
+          "score_delta_20d": -4.55,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
@@ -5307,9 +4829,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.321,
-              "z_rsm": -0.929,
-              "score": 38.6,
+              "z_rsr": -0.285,
+              "z_rsm": -0.921,
+              "score": 39.1,
               "quadrant": "Lagging"
             }
           ],
@@ -5442,11 +4964,250 @@
             },
             {
               "date": "2026-12-29",
-              "score": 38.6,
-              "rs_raw": 0.08515,
-              "z_rsr": -0.321,
-              "z_rsm": -0.929,
-              "z_trend": -0.354,
+              "score": 39.1,
+              "rs_raw": 0.08523,
+              "z_rsr": -0.285,
+              "z_rsm": -0.921,
+              "z_trend": -0.312,
+              "quadrant": "Lagging"
+            }
+          ]
+        },
+        {
+          "symbol": "XME",
+          "name": "金属矿业",
+          "group": "细分主题",
+          "is_emerging": false,
+          "close_price": 90.04,
+          "rs_raw": 0.12225,
+          "z_rsr": -0.82,
+          "z_rsm": -0.523,
+          "z_trend": -0.533,
+          "factor_contrib": {
+            "base": 50.0,
+            "rsr_pts": -6.56,
+            "rsm_pts": -4.18,
+            "trend_pts": -2.13,
+            "raw_total": 37.13
+          },
+          "heatmap_score": 37.1,
+          "score_delta_5d": 16.0,
+          "score_delta_20d": 15.26,
+          "quadrant": "Lagging",
+          "conviction": "Watch",
+          "rotation_nature": "Fundamental_Driven",
+          "has_alert": true,
+          "alert": {
+            "trigger_type": "SCORE_SURGE",
+            "detail": "SCORE_SURGE: 5d_delta=+17.63 (score=38.79)",
+            "ai_processed": 1
+          },
+          "trail": [
+            {
+              "date": "2026-12-15",
+              "z_rsr": -1.693,
+              "z_rsm": -1.056,
+              "score": 21.2,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-16",
+              "z_rsr": -1.981,
+              "z_rsm": -1.134,
+              "score": 16.9,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-17",
+              "z_rsr": -2.309,
+              "z_rsm": -1.271,
+              "score": 12.3,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-18",
+              "z_rsr": -1.748,
+              "z_rsm": -1.416,
+              "score": 18.3,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-21",
+              "z_rsr": -1.533,
+              "z_rsm": -1.406,
+              "score": 21.2,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-22",
+              "z_rsr": -1.221,
+              "z_rsm": -1.298,
+              "score": 25.7,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-23",
+              "z_rsr": -1.064,
+              "z_rsm": -1.229,
+              "score": 28.4,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-24",
+              "z_rsr": -1.05,
+              "z_rsm": -1.016,
+              "score": 30.3,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-28",
+              "z_rsr": -0.873,
+              "z_rsm": -0.792,
+              "score": 34.3,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-29",
+              "z_rsr": -0.82,
+              "z_rsm": -0.523,
+              "score": 37.1,
+              "quadrant": "Lagging"
+            }
+          ],
+          "history_15d": [
+            {
+              "date": "2026-12-08",
+              "score": 24.4,
+              "rs_raw": 0.12112,
+              "z_rsr": -1.338,
+              "z_rsm": -1.231,
+              "z_trend": -1.262,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-09",
+              "score": 27.8,
+              "rs_raw": 0.1242,
+              "z_rsr": -1.171,
+              "z_rsm": -1.065,
+              "z_trend": -1.07,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-10",
+              "score": 25.2,
+              "rs_raw": 0.12026,
+              "z_rsr": -1.426,
+              "z_rsm": -0.979,
+              "z_trend": -1.4,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-11",
+              "score": 23.8,
+              "rs_raw": 0.11968,
+              "z_rsr": -1.541,
+              "z_rsm": -0.962,
+              "z_trend": -1.534,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-14",
+              "score": 22.4,
+              "rs_raw": 0.11838,
+              "z_rsr": -1.633,
+              "z_rsm": -0.99,
+              "z_trend": -1.658,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-15",
+              "score": 21.2,
+              "rs_raw": 0.11824,
+              "z_rsr": -1.693,
+              "z_rsm": -1.056,
+              "z_trend": -1.713,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-16",
+              "score": 16.9,
+              "rs_raw": 0.11701,
+              "z_rsr": -1.981,
+              "z_rsm": -1.134,
+              "z_trend": -2.035,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-17",
+              "score": 12.3,
+              "rs_raw": 0.11647,
+              "z_rsr": -2.309,
+              "z_rsm": -1.271,
+              "z_trend": -2.261,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-18",
+              "score": 18.3,
+              "rs_raw": 0.11858,
+              "z_rsr": -1.748,
+              "z_rsm": -1.416,
+              "z_trend": -1.589,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-21",
+              "score": 21.2,
+              "rs_raw": 0.1191,
+              "z_rsr": -1.533,
+              "z_rsm": -1.406,
+              "z_trend": -1.332,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-22",
+              "score": 25.7,
+              "rs_raw": 0.12064,
+              "z_rsr": -1.221,
+              "z_rsm": -1.298,
+              "z_trend": -1.034,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-23",
+              "score": 28.4,
+              "rs_raw": 0.1217,
+              "z_rsr": -1.064,
+              "z_rsm": -1.229,
+              "z_trend": -0.811,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-24",
+              "score": 30.3,
+              "rs_raw": 0.1213,
+              "z_rsr": -1.05,
+              "z_rsm": -1.016,
+              "z_trend": -0.801,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-28",
+              "score": 34.3,
+              "rs_raw": 0.12219,
+              "z_rsr": -0.873,
+              "z_rsm": -0.792,
+              "z_trend": -0.585,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-29",
+              "score": 37.1,
+              "rs_raw": 0.12225,
+              "z_rsr": -0.82,
+              "z_rsm": -0.523,
+              "z_trend": -0.533,
               "quadrant": "Lagging"
             }
           ]
@@ -5456,21 +5217,21 @@
           "name": "大型制药",
           "group": "细分主题",
           "is_emerging": false,
-          "close_price": 116.98,
-          "rs_raw": 0.15848,
-          "z_rsr": -0.208,
-          "z_rsm": -1.174,
-          "z_trend": -0.606,
+          "close_price": 116.84,
+          "rs_raw": 0.15863,
+          "z_rsr": -0.179,
+          "z_rsm": -1.166,
+          "z_trend": -0.553,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -1.66,
-            "rsm_pts": -9.4,
-            "trend_pts": -2.43,
-            "raw_total": 36.51
+            "rsr_pts": -1.43,
+            "rsm_pts": -9.33,
+            "trend_pts": -2.21,
+            "raw_total": 37.03
           },
-          "heatmap_score": 36.5,
-          "score_delta_5d": -5.9,
-          "score_delta_20d": -34.02,
+          "heatmap_score": 37.0,
+          "score_delta_5d": -5.3,
+          "score_delta_20d": -33.5,
           "quadrant": "Lagging",
           "conviction": "Watch",
           "rotation_nature": "Crowded_Unwind",
@@ -5542,9 +5303,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.208,
-              "z_rsm": -1.174,
-              "score": 36.5,
+              "z_rsr": -0.179,
+              "z_rsm": -1.166,
+              "score": 37.0,
               "quadrant": "Lagging"
             }
           ],
@@ -5677,12 +5438,251 @@
             },
             {
               "date": "2026-12-29",
-              "score": 36.5,
-              "rs_raw": 0.15848,
-              "z_rsr": -0.208,
-              "z_rsm": -1.174,
-              "z_trend": -0.606,
+              "score": 37.0,
+              "rs_raw": 0.15863,
+              "z_rsr": -0.179,
+              "z_rsm": -1.166,
+              "z_trend": -0.553,
               "quadrant": "Lagging"
+            }
+          ]
+        },
+        {
+          "symbol": "URA",
+          "name": "核电铀矿",
+          "group": "前沿主题",
+          "is_emerging": false,
+          "close_price": 30.37,
+          "rs_raw": 0.04123,
+          "z_rsr": -1.439,
+          "z_rsm": 0.276,
+          "z_trend": -0.964,
+          "factor_contrib": {
+            "base": 50.0,
+            "rsr_pts": -11.51,
+            "rsm_pts": 2.2,
+            "trend_pts": -3.86,
+            "raw_total": 36.83
+          },
+          "heatmap_score": 36.8,
+          "score_delta_5d": 10.9,
+          "score_delta_20d": 32.97,
+          "quadrant": "Improving",
+          "conviction": "Watch",
+          "rotation_nature": "Fundamental_Driven",
+          "has_alert": true,
+          "alert": {
+            "trigger_type": "QUADRANT_SHIFT",
+            "detail": "QUADRANT_SHIFT: Lagging->Improving (2d confirmed) [KEY]",
+            "ai_processed": 1
+          },
+          "trail": [
+            {
+              "date": "2026-12-15",
+              "z_rsr": -1.739,
+              "z_rsm": -0.951,
+              "score": 22.5,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-16",
+              "z_rsr": -1.986,
+              "z_rsm": -0.904,
+              "score": 20.1,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-17",
+              "z_rsr": -1.859,
+              "z_rsm": -0.908,
+              "score": 22.6,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-18",
+              "z_rsr": -1.793,
+              "z_rsm": -0.816,
+              "score": 24.1,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-21",
+              "z_rsr": -1.753,
+              "z_rsm": -0.645,
+              "score": 25.9,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-22",
+              "z_rsr": -1.714,
+              "z_rsm": -0.453,
+              "score": 27.6,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-23",
+              "z_rsr": -1.546,
+              "z_rsm": -0.292,
+              "score": 31.2,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-24",
+              "z_rsr": -1.463,
+              "z_rsm": -0.014,
+              "score": 34.4,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-28",
+              "z_rsr": -1.571,
+              "z_rsm": 0.17,
+              "score": 34.5,
+              "quadrant": "Improving"
+            },
+            {
+              "date": "2026-12-29",
+              "z_rsr": -1.439,
+              "z_rsm": 0.276,
+              "score": 36.8,
+              "quadrant": "Improving"
+            }
+          ],
+          "history_15d": [
+            {
+              "date": "2026-12-08",
+              "score": 11.6,
+              "rs_raw": 0.04115,
+              "z_rsr": -1.991,
+              "z_rsm": -1.917,
+              "z_trend": -1.781,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-09",
+              "score": 12.3,
+              "rs_raw": 0.04163,
+              "z_rsr": -2.097,
+              "z_rsm": -1.679,
+              "z_trend": -1.874,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-10",
+              "score": 14.5,
+              "rs_raw": 0.0406,
+              "z_rsr": -2.095,
+              "z_rsm": -1.377,
+              "z_trend": -1.928,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-11",
+              "score": 16.1,
+              "rs_raw": 0.04078,
+              "z_rsr": -2.113,
+              "z_rsm": -1.159,
+              "z_trend": -1.923,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-14",
+              "score": 20.5,
+              "rs_raw": 0.04131,
+              "z_rsr": -1.843,
+              "z_rsm": -1.028,
+              "z_trend": -1.625,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-15",
+              "score": 22.5,
+              "rs_raw": 0.04169,
+              "z_rsr": -1.739,
+              "z_rsm": -0.951,
+              "z_trend": -1.489,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-16",
+              "score": 20.1,
+              "rs_raw": 0.04129,
+              "z_rsr": -1.986,
+              "z_rsm": -0.904,
+              "z_trend": -1.706,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-17",
+              "score": 22.6,
+              "rs_raw": 0.04198,
+              "z_rsr": -1.859,
+              "z_rsm": -0.908,
+              "z_trend": -1.327,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-18",
+              "score": 24.1,
+              "rs_raw": 0.04164,
+              "z_rsr": -1.793,
+              "z_rsm": -0.816,
+              "z_trend": -1.258,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-21",
+              "score": 25.9,
+              "rs_raw": 0.04137,
+              "z_rsr": -1.753,
+              "z_rsm": -0.645,
+              "z_trend": -1.223,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-22",
+              "score": 27.6,
+              "rs_raw": 0.04121,
+              "z_rsr": -1.714,
+              "z_rsm": -0.453,
+              "z_trend": -1.257,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-23",
+              "score": 31.2,
+              "rs_raw": 0.04157,
+              "z_rsr": -1.546,
+              "z_rsm": -0.292,
+              "z_trend": -1.019,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-24",
+              "score": 34.4,
+              "rs_raw": 0.04149,
+              "z_rsr": -1.463,
+              "z_rsm": -0.014,
+              "z_trend": -0.958,
+              "quadrant": "Lagging"
+            },
+            {
+              "date": "2026-12-28",
+              "score": 34.5,
+              "rs_raw": 0.04119,
+              "z_rsr": -1.571,
+              "z_rsm": 0.17,
+              "z_trend": -1.077,
+              "quadrant": "Improving"
+            },
+            {
+              "date": "2026-12-29",
+              "score": 36.8,
+              "rs_raw": 0.04123,
+              "z_rsr": -1.439,
+              "z_rsm": 0.276,
+              "z_trend": -0.964,
+              "quadrant": "Improving"
             }
           ]
         },
@@ -5691,21 +5691,21 @@
           "name": "罗素2000",
           "group": "基准风格",
           "is_emerging": false,
-          "close_price": 267.14,
-          "rs_raw": 0.36191,
-          "z_rsr": -0.598,
-          "z_rsm": -0.777,
-          "z_trend": -0.729,
+          "close_price": 266.68,
+          "rs_raw": 0.36206,
+          "z_rsr": -0.56,
+          "z_rsm": -0.772,
+          "z_trend": -0.68,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -4.78,
-            "rsm_pts": -6.22,
-            "trend_pts": -2.91,
-            "raw_total": 36.09
+            "rsr_pts": -4.48,
+            "rsm_pts": -6.18,
+            "trend_pts": -2.72,
+            "raw_total": 36.62
           },
-          "heatmap_score": 36.1,
-          "score_delta_5d": -4.0,
-          "score_delta_20d": -16.5,
+          "heatmap_score": 36.6,
+          "score_delta_5d": -3.4,
+          "score_delta_20d": -15.96,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
@@ -5777,9 +5777,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.598,
-              "z_rsm": -0.777,
-              "score": 36.1,
+              "z_rsr": -0.56,
+              "z_rsm": -0.772,
+              "score": 36.6,
               "quadrant": "Lagging"
             }
           ],
@@ -5912,11 +5912,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 36.1,
-              "rs_raw": 0.36191,
-              "z_rsr": -0.598,
-              "z_rsm": -0.777,
-              "z_trend": -0.729,
+              "score": 36.6,
+              "rs_raw": 0.36206,
+              "z_rsr": -0.56,
+              "z_rsm": -0.772,
+              "z_trend": -0.68,
               "quadrant": "Lagging"
             }
           ]
@@ -5926,21 +5926,21 @@
           "name": "原材料",
           "group": "核心行业",
           "is_emerging": false,
-          "close_price": 50.01,
-          "rs_raw": 0.06776,
-          "z_rsr": -0.393,
-          "z_rsm": -1.318,
-          "z_trend": -0.672,
+          "close_price": 49.86,
+          "rs_raw": 0.06769,
+          "z_rsr": -0.394,
+          "z_rsm": -1.314,
+          "z_trend": -0.659,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -3.14,
-            "rsm_pts": -10.54,
-            "trend_pts": -2.69,
-            "raw_total": 33.63
+            "rsr_pts": -3.16,
+            "rsm_pts": -10.51,
+            "trend_pts": -2.64,
+            "raw_total": 33.69
           },
-          "heatmap_score": 33.6,
-          "score_delta_5d": -0.4,
-          "score_delta_20d": -26.26,
+          "heatmap_score": 33.7,
+          "score_delta_5d": -0.3,
+          "score_delta_20d": -26.19,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
@@ -6012,9 +6012,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -0.393,
-              "z_rsm": -1.318,
-              "score": 33.6,
+              "z_rsr": -0.394,
+              "z_rsm": -1.314,
+              "score": 33.7,
               "quadrant": "Lagging"
             }
           ],
@@ -6147,11 +6147,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 33.6,
-              "rs_raw": 0.06776,
-              "z_rsr": -0.393,
-              "z_rsm": -1.318,
-              "z_trend": -0.672,
+              "score": 33.7,
+              "rs_raw": 0.06769,
+              "z_rsr": -0.394,
+              "z_rsm": -1.314,
+              "z_trend": -0.659,
               "quadrant": "Lagging"
             }
           ]
@@ -6161,21 +6161,21 @@
           "name": "黄金",
           "group": "宏观避险",
           "is_emerging": false,
-          "close_price": 327.71,
-          "rs_raw": 0.44397,
-          "z_rsr": -1.881,
+          "close_price": 326.49,
+          "rs_raw": 0.44326,
+          "z_rsr": -1.82,
           "z_rsm": -0.873,
-          "z_trend": -1.903,
+          "z_trend": -1.836,
           "factor_contrib": {
             "base": 50.0,
-            "rsr_pts": -15.05,
+            "rsr_pts": -14.56,
             "rsm_pts": -6.98,
-            "trend_pts": -7.61,
-            "raw_total": 20.36
+            "trend_pts": -7.34,
+            "raw_total": 21.12
           },
-          "heatmap_score": 20.4,
-          "score_delta_5d": -9.6,
-          "score_delta_20d": -6.41,
+          "heatmap_score": 21.1,
+          "score_delta_5d": -8.8,
+          "score_delta_20d": -5.65,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
@@ -6247,9 +6247,9 @@
             },
             {
               "date": "2026-12-29",
-              "z_rsr": -1.881,
+              "z_rsr": -1.82,
               "z_rsm": -0.873,
-              "score": 20.4,
+              "score": 21.1,
               "quadrant": "Lagging"
             }
           ],
@@ -6382,11 +6382,11 @@
             },
             {
               "date": "2026-12-29",
-              "score": 20.4,
-              "rs_raw": 0.44397,
-              "z_rsr": -1.881,
+              "score": 21.1,
+              "rs_raw": 0.44326,
+              "z_rsr": -1.82,
               "z_rsm": -0.873,
-              "z_trend": -1.903,
+              "z_trend": -1.836,
               "quadrant": "Lagging"
             }
           ]
@@ -6399,7 +6399,7 @@
           "trigger_type": "QUADRANT_SHIFT+STATE_DRIFT",
           "detail": "QUADRANT_SHIFT: Improving->Lagging (2d confirmed); STATE_DRIFT: thesis=Improving -> current=Lagging (2d confirmed)",
           "quadrant": "Lagging",
-          "heatmap_score": 41.2,
+          "heatmap_score": 42.3,
           "ai_processed": 1
         },
         {
@@ -6408,7 +6408,7 @@
           "trigger_type": "QUADRANT_SHIFT",
           "detail": "QUADRANT_SHIFT: Lagging->Improving (2d confirmed) [KEY]",
           "quadrant": "Improving",
-          "heatmap_score": 39.4,
+          "heatmap_score": 36.8,
           "ai_processed": 1
         },
         {
@@ -6417,7 +6417,7 @@
           "trigger_type": "SCORE_SURGE",
           "detail": "SCORE_SURGE: 5d_delta=+17.63 (score=38.79)",
           "quadrant": "Lagging",
-          "heatmap_score": 38.8,
+          "heatmap_score": 37.1,
           "ai_processed": 1
         },
         {
@@ -6435,7 +6435,7 @@
           "trigger_type": "STATE_DRIFT",
           "detail": "STATE_DRIFT: unarchived strong sector (Leading, score=79.49)",
           "quadrant": "Leading",
-          "heatmap_score": 79.5,
+          "heatmap_score": 77.6,
           "ai_processed": 0
         },
         {
@@ -6444,7 +6444,7 @@
           "trigger_type": "STATE_DRIFT",
           "detail": "STATE_DRIFT: unarchived strong sector (Leading, score=71.62)",
           "quadrant": "Leading",
-          "heatmap_score": 71.6,
+          "heatmap_score": 69.8,
           "ai_processed": 0
         }
       ],
@@ -6709,91 +6709,6 @@
             }
           ]
         },
-        "XLV": {
-          "symbol": "XLV",
-          "name": "医疗健康",
-          "market": "US",
-          "last_updated": "2026-12-28",
-          "current_conviction": "Watch",
-          "rotation_nature": "Technical_Flow_Only",
-          "invalidation_check": "首次建档",
-          "core_narrative": "XLV2日确认由Lagging回Weakening，但Z_RSR仅+0.095贴轴震荡，Z_RSM降至-0.859、20日跌26.13分，属技术反复。Q4反AI防御交易推高估值，叠CMS降价、政策担忧及美联储加息压制相对动量，资金跷跷板偏向CIBR(100.0)、XLC(81.6)与ITA(73.6)。",
-          "key_catalysts": [
-            {
-              "description": "LLY上调2026营收指引至910-920亿美元，GLP-1管线与药企并购(+57%)支撑盈利。",
-              "status": "Active",
-              "source_hint": "LLY指引及行业统计"
-            },
-            {
-              "description": "XLV最新周度净流入约6.92亿美元，对冲12月初赎回，年末防御资金博弈加剧。",
-              "status": "Active",
-              "source_hint": "ETF Channel资金流"
-            },
-            {
-              "description": "Q4反AI防御轮动推升XLV指数PE至31.14倍，估值修复红利已较充分计价。",
-              "status": "Priced_In",
-              "source_hint": "SSGA估值数据"
-            },
-            {
-              "description": "CMS第三轮13款药降价约45%，叠加美联储12月加息25bp，压制板块估值与动量。",
-              "status": "Active",
-              "source_hint": "CMS公告及Fed议息"
-            }
-          ],
-          "invalidation_conditions": [
-            "复权价有效跌破12月16日低点173.55且Z_RSR再度跌破-0.10，确认重回Lagging象限。",
-            "热力图得分跌破38.00或Z_RSM进一步下探-1.00以下，表明防御交易加速瓦解。",
-            "转多确认条件：复权价站稳185美元上方且Z_RSM拐头向上、热力图得分重返55.0以上。",
-            "基本面证伪：LLY下调2026营收指引低于910亿美元，或国会落地超预期药价限制法案。"
-          ],
-          "leading_stocks": [
-            "LLY",
-            "JNJ",
-            "ABBV",
-            "UNH",
-            "AMGN"
-          ],
-          "citations": [
-            {
-              "title": "cms.gov",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlZZZ_aOppR0jBOX8I9PAEPir8UwBQfneVxhnrLYzZSfM3eWgeSvn3G5JOtcyzmDbTCGw0CUNWpgjnesGN_D7UNnK_dLs_81ZRRF8Q_8kP_uesoYp0RBB14PdWCD2X2HILKk1OzhI7JrIlg0NzDCS2MjCz2RFWEbf_VlKeD_quZal2y980x9r5CUDJ2L8pNj4Edn2nVNINmdOT"
-            },
-            {
-              "title": "fsm.global",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgRDOcIxQds4lig9_ikImyFkLGslVwvTTYVkjQbyOkLm1mW87o4wdgXXTNjZOQOjP3DJPQZDomZVaGyCTtsJjH1nm9A0Pm-hG_8rEJAwIbIlv2uP9HEU6ub1ZuWjaBp2__FHLhby0c7rLdRwOEDai0l8pSjEXfljldphC1f_boYhmU-v4__t7skPqQB3KXH5OU2aJ25iasv6CVazAxpMQ3ryNeGmI="
-            },
-            {
-              "title": "indmoney.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf5wy6BsTRQvOpgLKS0298_T3VAeJLxI6UvtbCe1ORsay5rv21EWt2SXeNLOJ9p0DnrYV1BKZQr07FVj4KpniMle0bJkOMx1Wi00EVqHkg1bWMndKa5ffnE0MztNX4GXYc49Gc5Tz_pSe3n1kfE3HVjOh0fUkb497CZqkxtqL3YZ7MnHzHXBCN"
-            },
-            {
-              "title": "kalkine.com.au",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw-PhN2hrgAi-eKILkXj6wbGiEpVXcUx4rLhWn3BL0nFm_1v1HOVmTKX2QHVJFnlqQU2QSdLoCcfc2Tr6oXAMtbqtM6U5T9K6nYHqyBG6Yl7Ik2c0tcNT3zyiP0SPHaFFG-WWJxGlTePL8Jce-AgOhre0TcJwjimfr1EYQ6R-BwNSwRv3_htIgoxYQPgPxhpfgSM2nVDHUymSC7GrtudKhbh_dLP0Mo_HisI21h_gf_q35ac8WxK85LidUq1qMb2M="
-            },
-            {
-              "title": "nasdaq.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSU1T-6UxSpJApkziGYUVMLreZ-dCN8Tuof3CYIQOV4ArXcegrKJvStSxW5AsLC0vCKyLXwzdyZMuLj53IZ-ureRTLbfI5asVH1jsHbj3CushFliDrXTSjVWFjPj9NEF_UyLtk"
-            },
-            {
-              "title": "247wallst.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO-UtztOKc9vrILi2GsvhJTX5djPsOqbyeT7avq1x_XAJOArge68X-c453uLMc_KW0n-u167bwOu9gBzA-Rd5ZRdwtXEYD64uwPP2dhOu2RCQRoiEsZIQ6B7D22RQXAunOOJJHvrKkcbpFLJWkmIrEE4fDwmKrPArKHdZEgWck16d-05J44NqmgyW4DcHh2z6tm3dDvJHHIfjroPAeQLZMKHVa9--0Lo4k2F-Id_Zm"
-            },
-            {
-              "title": "tradingview.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMOHG_0AsYQfbo7llEL9VUjifyuM1FYIsaa5m-aMmX73dmV-CbNS2KJlijR-p23dCSxvIcTkNfdSMJpSgtF5ajByDgkgOlzb1sV9eku2QEFr-DPDNtsyqNQwlkB1Ma8vGBowuGaC1QXbs="
-            }
-          ],
-          "history_log": [
-            {
-              "date": "2026-12-28",
-              "quadrant": "Weakening",
-              "score": 42.77,
-              "conviction": "Watch",
-              "rotation_nature": "Technical_Flow_Only",
-              "summary": "首次建档：XLV贴零轴由Lagging弱返Weakening，但Z_RSM续跌至-0.859，定性为技术反复并予Watch评级。"
-            }
-          ]
-        },
         "TLT": {
           "symbol": "TLT",
           "name": "20年+美债",
@@ -6904,6 +6819,91 @@
             }
           ]
         },
+        "XLV": {
+          "symbol": "XLV",
+          "name": "医疗健康",
+          "market": "US",
+          "last_updated": "2026-12-28",
+          "current_conviction": "Watch",
+          "rotation_nature": "Technical_Flow_Only",
+          "invalidation_check": "首次建档",
+          "core_narrative": "XLV2日确认由Lagging回Weakening，但Z_RSR仅+0.095贴轴震荡，Z_RSM降至-0.859、20日跌26.13分，属技术反复。Q4反AI防御交易推高估值，叠CMS降价、政策担忧及美联储加息压制相对动量，资金跷跷板偏向CIBR(100.0)、XLC(81.6)与ITA(73.6)。",
+          "key_catalysts": [
+            {
+              "description": "LLY上调2026营收指引至910-920亿美元，GLP-1管线与药企并购(+57%)支撑盈利。",
+              "status": "Active",
+              "source_hint": "LLY指引及行业统计"
+            },
+            {
+              "description": "XLV最新周度净流入约6.92亿美元，对冲12月初赎回，年末防御资金博弈加剧。",
+              "status": "Active",
+              "source_hint": "ETF Channel资金流"
+            },
+            {
+              "description": "Q4反AI防御轮动推升XLV指数PE至31.14倍，估值修复红利已较充分计价。",
+              "status": "Priced_In",
+              "source_hint": "SSGA估值数据"
+            },
+            {
+              "description": "CMS第三轮13款药降价约45%，叠加美联储12月加息25bp，压制板块估值与动量。",
+              "status": "Active",
+              "source_hint": "CMS公告及Fed议息"
+            }
+          ],
+          "invalidation_conditions": [
+            "复权价有效跌破12月16日低点173.55且Z_RSR再度跌破-0.10，确认重回Lagging象限。",
+            "热力图得分跌破38.00或Z_RSM进一步下探-1.00以下，表明防御交易加速瓦解。",
+            "转多确认条件：复权价站稳185美元上方且Z_RSM拐头向上、热力图得分重返55.0以上。",
+            "基本面证伪：LLY下调2026营收指引低于910亿美元，或国会落地超预期药价限制法案。"
+          ],
+          "leading_stocks": [
+            "LLY",
+            "JNJ",
+            "ABBV",
+            "UNH",
+            "AMGN"
+          ],
+          "citations": [
+            {
+              "title": "cms.gov",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlZZZ_aOppR0jBOX8I9PAEPir8UwBQfneVxhnrLYzZSfM3eWgeSvn3G5JOtcyzmDbTCGw0CUNWpgjnesGN_D7UNnK_dLs_81ZRRF8Q_8kP_uesoYp0RBB14PdWCD2X2HILKk1OzhI7JrIlg0NzDCS2MjCz2RFWEbf_VlKeD_quZal2y980x9r5CUDJ2L8pNj4Edn2nVNINmdOT"
+            },
+            {
+              "title": "fsm.global",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgRDOcIxQds4lig9_ikImyFkLGslVwvTTYVkjQbyOkLm1mW87o4wdgXXTNjZOQOjP3DJPQZDomZVaGyCTtsJjH1nm9A0Pm-hG_8rEJAwIbIlv2uP9HEU6ub1ZuWjaBp2__FHLhby0c7rLdRwOEDai0l8pSjEXfljldphC1f_boYhmU-v4__t7skPqQB3KXH5OU2aJ25iasv6CVazAxpMQ3ryNeGmI="
+            },
+            {
+              "title": "indmoney.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf5wy6BsTRQvOpgLKS0298_T3VAeJLxI6UvtbCe1ORsay5rv21EWt2SXeNLOJ9p0DnrYV1BKZQr07FVj4KpniMle0bJkOMx1Wi00EVqHkg1bWMndKa5ffnE0MztNX4GXYc49Gc5Tz_pSe3n1kfE3HVjOh0fUkb497CZqkxtqL3YZ7MnHzHXBCN"
+            },
+            {
+              "title": "kalkine.com.au",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw-PhN2hrgAi-eKILkXj6wbGiEpVXcUx4rLhWn3BL0nFm_1v1HOVmTKX2QHVJFnlqQU2QSdLoCcfc2Tr6oXAMtbqtM6U5T9K6nYHqyBG6Yl7Ik2c0tcNT3zyiP0SPHaFFG-WWJxGlTePL8Jce-AgOhre0TcJwjimfr1EYQ6R-BwNSwRv3_htIgoxYQPgPxhpfgSM2nVDHUymSC7GrtudKhbh_dLP0Mo_HisI21h_gf_q35ac8WxK85LidUq1qMb2M="
+            },
+            {
+              "title": "nasdaq.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSU1T-6UxSpJApkziGYUVMLreZ-dCN8Tuof3CYIQOV4ArXcegrKJvStSxW5AsLC0vCKyLXwzdyZMuLj53IZ-ureRTLbfI5asVH1jsHbj3CushFliDrXTSjVWFjPj9NEF_UyLtk"
+            },
+            {
+              "title": "247wallst.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO-UtztOKc9vrILi2GsvhJTX5djPsOqbyeT7avq1x_XAJOArge68X-c453uLMc_KW0n-u167bwOu9gBzA-Rd5ZRdwtXEYD64uwPP2dhOu2RCQRoiEsZIQ6B7D22RQXAunOOJJHvrKkcbpFLJWkmIrEE4fDwmKrPArKHdZEgWck16d-05J44NqmgyW4DcHh2z6tm3dDvJHHIfjroPAeQLZMKHVa9--0Lo4k2F-Id_Zm"
+            },
+            {
+              "title": "tradingview.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMOHG_0AsYQfbo7llEL9VUjifyuM1FYIsaa5m-aMmX73dmV-CbNS2KJlijR-p23dCSxvIcTkNfdSMJpSgtF5ajByDgkgOlzb1sV9eku2QEFr-DPDNtsyqNQwlkB1Ma8vGBowuGaC1QXbs="
+            }
+          ],
+          "history_log": [
+            {
+              "date": "2026-12-28",
+              "quadrant": "Weakening",
+              "score": 42.77,
+              "conviction": "Watch",
+              "rotation_nature": "Technical_Flow_Only",
+              "summary": "首次建档：XLV贴零轴由Lagging弱返Weakening，但Z_RSM续跌至-0.859，定性为技术反复并予Watch评级。"
+            }
+          ]
+        },
         "SOXX": {
           "symbol": "SOXX",
           "name": "半导体",
@@ -6957,108 +6957,6 @@
               "conviction": "Watch",
               "rotation_nature": "Fundamental_Driven",
               "summary": "首次建档：SOXX依托MU与AVGO强劲基本面由Lagging确认切入Improving（Z_RSM转正至+0.431），但政策压制犹存，暂给Watch评级。"
-            }
-          ]
-        },
-        "URA": {
-          "symbol": "URA",
-          "name": "核电铀矿",
-          "market": "US",
-          "last_updated": "2026-12-29",
-          "current_conviction": "Watch",
-          "rotation_nature": "Fundamental_Driven",
-          "invalidation_check": "首次建档",
-          "core_narrative": "URA自年初高点回撤近半后超跌修复，铀长协价创98.5美元/磅新高与股价显著背离。12月下旬亚马逊签约Vistra核电PPA及SMR可研、EIA披露1049MW增容规划，驱动其确认切入Improving。高拥挤的CIBR、XLC、ITA与滞后的GLD/XLE反差明显，资金初现回补核电上游迹象，但Z_Trend(-0.733)仍负，暂评Watch。",
-          "key_catalysts": [
-            {
-              "description": "铀长协价创98.5美元/磅新高，现货稳守89.7美元，供需偏紧支撑基本面",
-              "status": "Active",
-              "source_hint": "行业价格数据及世界核新闻(11-12月)"
-            },
-            {
-              "description": "亚马逊签Vistra 1872MW核电20年PPA并资助960MW SMR可研",
-              "status": "Active",
-              "source_hint": "Vistra 8-K及世界核新闻(12月21日)"
-            },
-            {
-              "description": "EIA披露美核电至2034年计划增容1049MW，60%集中PJM数据中心区",
-              "status": "Active",
-              "source_hint": "EIA-860M报告及行业新闻(12月18-23日)"
-            },
-            {
-              "description": "哈原工签Kairos供铀协议，Oklo扩大Lightbridge燃料合作",
-              "status": "Active",
-              "source_hint": "公司公告及Seeking Alpha(12月15-17日)"
-            },
-            {
-              "description": "无营收SMR商业化受阻，NuScale遇诉且Cameco Q3业绩不及预期",
-              "status": "Falsified",
-              "source_hint": "CCJ Q3财报及12月行业新闻"
-            }
-          ],
-          "invalidation_conditions": [
-            "URA复权收盘价有效跌破28.50美元且Z_RSM回落至0轴下方，确认Improving象限突破失败",
-            "热力图得分回落至30.0以下并连续2个交易日退回Lagging象限",
-            "铀现货价格跌破80美元/磅或长协价格指标自98.50美元/磅高位跌破90美元/磅",
-            "龙头Cameco(CCJ) 2026全年铀产量低于1950万磅指引下限或长协签约显著放缓"
-          ],
-          "leading_stocks": [
-            "CCJ",
-            "SRUUF",
-            "NXE",
-            "OKLO",
-            "UEC"
-          ],
-          "citations": [
-            {
-              "title": "seekingalpha.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4E84ZjE1jwLlcLo_9UL07r-nxzQJW5-dEPY4QOvSDaa_GuwX5IRSfJ693MUaFv5v60dBNhzgeCraDv9YiZOvRORyYnVdoxdzT3OfIE8qXA2vFFtSppmUR8r8ByPxpJFqTE57hSSIqdep5j1RduyDZFbc="
-            },
-            {
-              "title": "nasdaq.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLqzTEzXokMVKwHciJNA8O77bJ3kqEeW6ptwJje66kVkw_7WxnXxmeoVlo2TJ4NYyoHRAjO_66PChh5MvHSO3Ccm1B4MqoIBqqzZnOMDYl-Ru9WuGiY6tfR4IUG7cQ-UxhZpbIujvTePyQJSU6yzkkq3TFGWc="
-            },
-            {
-              "title": "world-nuclear-news.org",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa9dZ201LlREq-9EFN_T1sgpIzd0lWBxvO7W_fW-YIBhdGo-prvoK48riwt6N5GpMr7qpqBoU7pY6R6qQcIZlibwNwUFZ45tyGt3IJvh9U_Q55IIgVEj2_9nCnqTcDsVV52W36vPRHsnNGzeDdxakbYupIDZIPpmmNdIqUiy28whOoHBVM1TorKfpQp9SUTpmw6hr-_-JIOBNh"
-            },
-            {
-              "title": "tftc.io",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbRuHvQmmNKi_LMmrefv30NeXUPj2GHKipK_BmXI-UwLPORSSFzyJy-F2_drU_VKjZfX-nIdmXksV5fwdRqbXHlDEaqvQQrXBFSIrZL0i6xHGCdZKERC-U-06OIqnHqEoDMzyipXaNhnFKwo2j9W9e0Ae84g4="
-            },
-            {
-              "title": "world-nuclear-news.org",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBa6G-kMst527XmLOlVDqj0DxtpMKW0bvgEHgptBd6-uP4R0o3IiiWG2V17z9R_d8gU2eKPCBzQaEHHshzvXB4zq7fMVL1M6JX4Myq_fgPR0nP9rIg1cVGIIH7ze2cGkh5pp0GYw=="
-            },
-            {
-              "title": "youtube.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRKZ83XMcuX-rSZjouTI0qQK7gIqG0kJjcvmcQ1Pr904znDEwLsLDPngYpfbxox5gny-Jm9tjaAI5Zz9dLDtaXz7vREOo4cdLBTZRmpC_lwNftj29Ipw0p05IjmYttKdA="
-            },
-            {
-              "title": "seekingalpha.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJHladjyq5INE6EXN9MaxHLF9eJJkp9S1-oecGu1lKaiBmaTCkmWo8f-X7G82U5bDhNE0tggAP38vpSapaTfy4igrhJ79wj_DLfA3oOSLlxr1yEE25XTTAp7esEOQF7xT_P40XBL5upHLtGmQ3cTKalXMxcSsMQXliKPvQ"
-            },
-            {
-              "title": "caucasusbusinessjournal.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESEtT3AVIjsleLm0xmHSwEmSgLefcRvzdWWX52i1_X79O187rP43R9oL_cZDwUhZ2Uwl2wEmOIGV_DS5wQLaZunxDkK4HW365rI6jAK4-xFlJmrwExcc5b4vAyb-mI_0JmuFs9wfEatShz7iluXVKFQXznG_Yn9ApQFPYliSMP3J3xd36Is5NpcI77u2elKyj735z2CqTvh_4c1ScsdiV2xl2IJ18hJwW2D6TJHU5Irz8ZjQzUFGZWfH4m7Aw="
-            },
-            {
-              "title": "247wallst.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvJ_SL2woE3CvBCAKtrzYdhkmAfNuetA4dBqrMGfDjRxej29NMZaeeJ4Uu83JQqiEw9RsyCBpPz8Q8QkZY5SLHQZ3lx-PaHQGt1BY4r2IVfQ9PqnaDzdv0mEDe6crMw0s1IkuUkX5_Trdn686VSoLIXsASaT2vbdLTz8W3VrTgl3_H_R56ySgX-hYqJecZ_WPyur7ilUxa-ALLRIeP7VD2EWYmGW6cRgOKhjQvweZoYwaJtc4="
-            },
-            {
-              "title": "pluang.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFqr_WY01GtpiMHZEfLhijbZq6dj3N9gGgTodXUG6cCM1dVvvLQAZ0ycoxQuVqY2zoVvX4Tuob8IM2pH1Vj928ozGWW6KfGNZsSAELNzyERLTs1GOsI7QeUEbeegtyNnGlDgQ-9yfdGerP1QlohlKfqs7v"
-            }
-          ],
-          "history_log": [
-            {
-              "date": "2026-12-29",
-              "quadrant": "Improving",
-              "score": 39.44,
-              "conviction": "Watch",
-              "rotation_nature": "Fundamental_Driven",
-              "summary": "首次建档：URA受益长协价新高及科技巨头核电PPA催化，连续2日自Lagging切入Improving，但中期趋势未转正，暂评Watch。"
             }
           ]
         },
@@ -7178,6 +7076,108 @@
               "summary": "首次建档：PPH自Leading急跌至Lagging(得分40.93)，受防御抱团退潮及PFE/BMY/GLP-1利空共振压制，评级Watch。"
             }
           ]
+        },
+        "URA": {
+          "symbol": "URA",
+          "name": "核电铀矿",
+          "market": "US",
+          "last_updated": "2026-12-29",
+          "current_conviction": "Watch",
+          "rotation_nature": "Fundamental_Driven",
+          "invalidation_check": "首次建档",
+          "core_narrative": "URA自年初高点回撤近半后超跌修复，铀长协价创98.5美元/磅新高与股价显著背离。12月下旬亚马逊签约Vistra核电PPA及SMR可研、EIA披露1049MW增容规划，驱动其确认切入Improving。高拥挤的CIBR、XLC、ITA与滞后的GLD/XLE反差明显，资金初现回补核电上游迹象，但Z_Trend(-0.733)仍负，暂评Watch。",
+          "key_catalysts": [
+            {
+              "description": "铀长协价创98.5美元/磅新高，现货稳守89.7美元，供需偏紧支撑基本面",
+              "status": "Active",
+              "source_hint": "行业价格数据及世界核新闻(11-12月)"
+            },
+            {
+              "description": "亚马逊签Vistra 1872MW核电20年PPA并资助960MW SMR可研",
+              "status": "Active",
+              "source_hint": "Vistra 8-K及世界核新闻(12月21日)"
+            },
+            {
+              "description": "EIA披露美核电至2034年计划增容1049MW，60%集中PJM数据中心区",
+              "status": "Active",
+              "source_hint": "EIA-860M报告及行业新闻(12月18-23日)"
+            },
+            {
+              "description": "哈原工签Kairos供铀协议，Oklo扩大Lightbridge燃料合作",
+              "status": "Active",
+              "source_hint": "公司公告及Seeking Alpha(12月15-17日)"
+            },
+            {
+              "description": "无营收SMR商业化受阻，NuScale遇诉且Cameco Q3业绩不及预期",
+              "status": "Falsified",
+              "source_hint": "CCJ Q3财报及12月行业新闻"
+            }
+          ],
+          "invalidation_conditions": [
+            "URA复权收盘价有效跌破28.50美元且Z_RSM回落至0轴下方，确认Improving象限突破失败",
+            "热力图得分回落至30.0以下并连续2个交易日退回Lagging象限",
+            "铀现货价格跌破80美元/磅或长协价格指标自98.50美元/磅高位跌破90美元/磅",
+            "龙头Cameco(CCJ) 2026全年铀产量低于1950万磅指引下限或长协签约显著放缓"
+          ],
+          "leading_stocks": [
+            "CCJ",
+            "SRUUF",
+            "NXE",
+            "OKLO",
+            "UEC"
+          ],
+          "citations": [
+            {
+              "title": "seekingalpha.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4E84ZjE1jwLlcLo_9UL07r-nxzQJW5-dEPY4QOvSDaa_GuwX5IRSfJ693MUaFv5v60dBNhzgeCraDv9YiZOvRORyYnVdoxdzT3OfIE8qXA2vFFtSppmUR8r8ByPxpJFqTE57hSSIqdep5j1RduyDZFbc="
+            },
+            {
+              "title": "nasdaq.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLqzTEzXokMVKwHciJNA8O77bJ3kqEeW6ptwJje66kVkw_7WxnXxmeoVlo2TJ4NYyoHRAjO_66PChh5MvHSO3Ccm1B4MqoIBqqzZnOMDYl-Ru9WuGiY6tfR4IUG7cQ-UxhZpbIujvTePyQJSU6yzkkq3TFGWc="
+            },
+            {
+              "title": "world-nuclear-news.org",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa9dZ201LlREq-9EFN_T1sgpIzd0lWBxvO7W_fW-YIBhdGo-prvoK48riwt6N5GpMr7qpqBoU7pY6R6qQcIZlibwNwUFZ45tyGt3IJvh9U_Q55IIgVEj2_9nCnqTcDsVV52W36vPRHsnNGzeDdxakbYupIDZIPpmmNdIqUiy28whOoHBVM1TorKfpQp9SUTpmw6hr-_-JIOBNh"
+            },
+            {
+              "title": "tftc.io",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbRuHvQmmNKi_LMmrefv30NeXUPj2GHKipK_BmXI-UwLPORSSFzyJy-F2_drU_VKjZfX-nIdmXksV5fwdRqbXHlDEaqvQQrXBFSIrZL0i6xHGCdZKERC-U-06OIqnHqEoDMzyipXaNhnFKwo2j9W9e0Ae84g4="
+            },
+            {
+              "title": "world-nuclear-news.org",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBa6G-kMst527XmLOlVDqj0DxtpMKW0bvgEHgptBd6-uP4R0o3IiiWG2V17z9R_d8gU2eKPCBzQaEHHshzvXB4zq7fMVL1M6JX4Myq_fgPR0nP9rIg1cVGIIH7ze2cGkh5pp0GYw=="
+            },
+            {
+              "title": "youtube.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRKZ83XMcuX-rSZjouTI0qQK7gIqG0kJjcvmcQ1Pr904znDEwLsLDPngYpfbxox5gny-Jm9tjaAI5Zz9dLDtaXz7vREOo4cdLBTZRmpC_lwNftj29Ipw0p05IjmYttKdA="
+            },
+            {
+              "title": "seekingalpha.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJHladjyq5INE6EXN9MaxHLF9eJJkp9S1-oecGu1lKaiBmaTCkmWo8f-X7G82U5bDhNE0tggAP38vpSapaTfy4igrhJ79wj_DLfA3oOSLlxr1yEE25XTTAp7esEOQF7xT_P40XBL5upHLtGmQ3cTKalXMxcSsMQXliKPvQ"
+            },
+            {
+              "title": "caucasusbusinessjournal.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESEtT3AVIjsleLm0xmHSwEmSgLefcRvzdWWX52i1_X79O187rP43R9oL_cZDwUhZ2Uwl2wEmOIGV_DS5wQLaZunxDkK4HW365rI6jAK4-xFlJmrwExcc5b4vAyb-mI_0JmuFs9wfEatShz7iluXVKFQXznG_Yn9ApQFPYliSMP3J3xd36Is5NpcI77u2elKyj735z2CqTvh_4c1ScsdiV2xl2IJ18hJwW2D6TJHU5Irz8ZjQzUFGZWfH4m7Aw="
+            },
+            {
+              "title": "247wallst.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvJ_SL2woE3CvBCAKtrzYdhkmAfNuetA4dBqrMGfDjRxej29NMZaeeJ4Uu83JQqiEw9RsyCBpPz8Q8QkZY5SLHQZ3lx-PaHQGt1BY4r2IVfQ9PqnaDzdv0mEDe6crMw0s1IkuUkX5_Trdn686VSoLIXsASaT2vbdLTz8W3VrTgl3_H_R56ySgX-hYqJecZ_WPyur7ilUxa-ALLRIeP7VD2EWYmGW6cRgOKhjQvweZoYwaJtc4="
+            },
+            {
+              "title": "pluang.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFqr_WY01GtpiMHZEfLhijbZq6dj3N9gGgTodXUG6cCM1dVvvLQAZ0ycoxQuVqY2zoVvX4Tuob8IM2pH1Vj928ozGWW6KfGNZsSAELNzyERLTs1GOsI7QeUEbeegtyNnGlDgQ-9yfdGerP1QlohlKfqs7v"
+            }
+          ],
+          "history_log": [
+            {
+              "date": "2026-12-29",
+              "quadrant": "Improving",
+              "score": 39.44,
+              "conviction": "Watch",
+              "rotation_nature": "Fundamental_Driven",
+              "summary": "首次建档：URA受益长协价新高及科技巨头核电PPA催化，连续2日自Lagging切入Improving，但中期趋势未转正，暂评Watch。"
+            }
+          ]
         }
       },
       "recent_breakouts": [
@@ -7213,14 +7213,14 @@
         "quadrant_counts": {
           "Leading": 7,
           "Improving": 6,
-          "Weakening": 4,
-          "Lagging": 10
+          "Weakening": 5,
+          "Lagging": 9
         },
         "quadrant_pcts": {
           "Leading": 25.9,
           "Improving": 22.2,
-          "Weakening": 14.8,
-          "Lagging": 37.0
+          "Weakening": 18.5,
+          "Lagging": 33.3
         },
         "strong_count": 6,
         "strong_pct": 22.2,
@@ -7232,16 +7232,16 @@
         {
           "group": "细分主题",
           "count": 7,
-          "avg_score": 56.5,
-          "avg_delta_5d": -0.2,
+          "avg_score": 56.3,
+          "avg_delta_5d": -0.4,
           "leading_count": 3,
           "top_symbol": "CIBR"
         },
         {
           "group": "前沿主题",
           "count": 5,
-          "avg_score": 53.2,
-          "avg_delta_5d": 2.7,
+          "avg_score": 52.5,
+          "avg_delta_5d": 2.0,
           "leading_count": 2,
           "top_symbol": "UFO"
         },
@@ -7256,16 +7256,16 @@
         {
           "group": "基准风格",
           "count": 2,
-          "avg_score": 43.4,
-          "avg_delta_5d": 0.0,
+          "avg_score": 43.9,
+          "avg_delta_5d": 0.6,
           "leading_count": 0,
           "top_symbol": "QQQ"
         },
         {
           "group": "宏观避险",
           "count": 2,
-          "avg_score": 30.8,
-          "avg_delta_5d": -11.6,
+          "avg_score": 31.7,
+          "avg_delta_5d": -10.6,
           "leading_count": 0,
           "top_symbol": "TLT"
         }
@@ -7311,7 +7311,7 @@
           },
           "heatmap_score": 76.0,
           "score_delta_5d": 10.5,
-          "score_delta_20d": 41.21,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -7550,7 +7550,7 @@
           },
           "heatmap_score": 72.8,
           "score_delta_5d": 4.9,
-          "score_delta_20d": 18.82,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -7789,7 +7789,7 @@
           },
           "heatmap_score": 72.4,
           "score_delta_5d": 2.4,
-          "score_delta_20d": 13.54,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -8028,7 +8028,7 @@
           },
           "heatmap_score": 69.4,
           "score_delta_5d": 1.7,
-          "score_delta_20d": 5.62,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -8267,7 +8267,7 @@
           },
           "heatmap_score": 68.6,
           "score_delta_5d": -0.7,
-          "score_delta_20d": -1.63,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -8506,7 +8506,7 @@
           },
           "heatmap_score": 61.8,
           "score_delta_5d": -3.0,
-          "score_delta_20d": 10.85,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -8741,7 +8741,7 @@
           },
           "heatmap_score": 59.5,
           "score_delta_5d": -1.4,
-          "score_delta_20d": -5.44,
+          "score_delta_20d": null,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -8976,7 +8976,7 @@
           },
           "heatmap_score": 56.3,
           "score_delta_5d": -0.4,
-          "score_delta_20d": 18.77,
+          "score_delta_20d": null,
           "quadrant": "Improving",
           "conviction": null,
           "rotation_nature": null,
@@ -9211,7 +9211,7 @@
           },
           "heatmap_score": 53.9,
           "score_delta_5d": -5.8,
-          "score_delta_20d": -8.65,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -9446,7 +9446,7 @@
           },
           "heatmap_score": 53.9,
           "score_delta_5d": -1.6,
-          "score_delta_20d": 4.42,
+          "score_delta_20d": null,
           "quadrant": "Leading",
           "conviction": null,
           "rotation_nature": null,
@@ -9681,7 +9681,7 @@
           },
           "heatmap_score": 51.1,
           "score_delta_5d": 1.2,
-          "score_delta_20d": -8.52,
+          "score_delta_20d": null,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -9916,7 +9916,7 @@
           },
           "heatmap_score": 47.5,
           "score_delta_5d": 3.5,
-          "score_delta_20d": -7.55,
+          "score_delta_20d": null,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -10151,7 +10151,7 @@
           },
           "heatmap_score": 45.3,
           "score_delta_5d": 4.8,
-          "score_delta_20d": 17.81,
+          "score_delta_20d": null,
           "quadrant": "Improving",
           "conviction": "Watch",
           "rotation_nature": "Technical_Flow_Only",
@@ -10386,7 +10386,7 @@
           },
           "heatmap_score": 42.5,
           "score_delta_5d": 1.9,
-          "score_delta_20d": -22.63,
+          "score_delta_20d": null,
           "quadrant": "Weakening",
           "conviction": null,
           "rotation_nature": null,
@@ -10621,7 +10621,7 @@
           },
           "heatmap_score": 41.8,
           "score_delta_5d": -18.7,
-          "score_delta_20d": -40.11,
+          "score_delta_20d": null,
           "quadrant": "Weakening",
           "conviction": "Watch",
           "rotation_nature": "Crowded_Unwind",
@@ -10860,7 +10860,7 @@
           },
           "heatmap_score": 39.2,
           "score_delta_5d": -12.9,
-          "score_delta_20d": -11.48,
+          "score_delta_20d": null,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
@@ -11095,7 +11095,7 @@
           },
           "heatmap_score": 33.2,
           "score_delta_5d": -2.8,
-          "score_delta_20d": 21.61,
+          "score_delta_20d": null,
           "quadrant": "Improving",
           "conviction": null,
           "rotation_nature": null,
@@ -11330,7 +11330,7 @@
           },
           "heatmap_score": 33.2,
           "score_delta_5d": 15.9,
-          "score_delta_20d": 32.51,
+          "score_delta_20d": null,
           "quadrant": "Improving",
           "conviction": null,
           "rotation_nature": null,
@@ -11569,7 +11569,7 @@
           },
           "heatmap_score": 30.4,
           "score_delta_5d": 8.7,
-          "score_delta_20d": 0.37,
+          "score_delta_20d": null,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
@@ -11804,7 +11804,7 @@
           },
           "heatmap_score": 25.3,
           "score_delta_5d": -13.3,
-          "score_delta_20d": -49.83,
+          "score_delta_20d": null,
           "quadrant": "Lagging",
           "conviction": "Bearish",
           "rotation_nature": "Crowded_Unwind",
@@ -12043,7 +12043,7 @@
           },
           "heatmap_score": 15.9,
           "score_delta_5d": 4.7,
-          "score_delta_20d": -29.7,
+          "score_delta_20d": null,
           "quadrant": "Lagging",
           "conviction": null,
           "rotation_nature": null,
