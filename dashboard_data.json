@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 12:07:19",
+  "generated_at": "2027-01-01 10:04:51",
   "markets": {
     "US": {
       "benchmark": "SPY",
@@ -3347,7 +3347,7 @@
           "alert": {
             "trigger_type": "QUADRANT_SHIFT",
             "detail": "QUADRANT_SHIFT: Leading->Lagging (2d confirmed)",
-            "ai_processed": 0
+            "ai_processed": 1
           },
           "trail": [
             {
@@ -6388,7 +6388,7 @@
           "detail": "QUADRANT_SHIFT: Leading->Lagging (2d confirmed)",
           "quadrant": "Lagging",
           "heatmap_score": 44.6,
-          "ai_processed": 0
+          "ai_processed": 1
         },
         {
           "symbol": "ITA",
@@ -6832,42 +6832,42 @@
           "symbol": "XBI",
           "name": "生物科技",
           "market": "US",
-          "last_updated": "2026-12-29",
+          "last_updated": "2026-12-30",
           "current_conviction": "Watch",
           "rotation_nature": "Crowded_Unwind",
-          "invalidation_check": "首次建档",
-          "core_narrative": "XBI自12月17日峰值77.5跌至48.20（5日-15.17），直接落入Lagging。虽有全年约1500亿美元并购支撑，但美联储加息、10Y美债超5%及MRNA年底获利了结触发拥挤交易退潮。资金跷跷板效应显著，正从生物科技流向CIBR（100.0）、XLC（78.3）、ITA（69.5）等强势赛道。",
+          "invalidation_check": "旧档案3条证伪条件均未触发：1）下破条件未触发，收盘152.6300美元高于147.00美元支撑（当前200日均线约147.50美元），热力图得分44.64高于35.0且Z_Trend为-0.356高于-1.0；2）上破条件未触发，价格远低于161.00美元，得分44.64低于60.0且RRG连续2日确认Lagging；3）宏观恶化条件未触发，12月30日10Y美债收益率收于5.07%，尚未站稳5.25%上方，2027年Q1并购数据尚未开始。",
+          "core_narrative": "XBI连续2日确认落入Lagging，得分自峰值77.5跌至44.64（5日-14.68），Z_RSM降至-0.361，拥挤退潮延续。虽MRNA赢下13亿美元专利上诉反弹，但难抵等权利率压制；偏鹰FOMC纪要强化2027续加息预期，10Y美债收5.07%。资金跷跷板显著，正流向网安事件催化的CIBR(100.0)及XLC、ITA等强势板块。",
           "key_catalysts": [
             {
-              "description": "阿斯利康超百亿美元购RYTM及赛诺菲410亿美元购INSM等并购利好已基本计价",
+              "description": "12月30日FOMC纪要偏鹰，10Y美债收5.07%压制估值",
+              "status": "Active",
+              "source_hint": "12月30日FOMC纪要/美债行情"
+            },
+            {
+              "description": "Gemini代码被盗引爆网安CIBR，年底资金加速分流",
+              "status": "Active",
+              "source_hint": "12月29-30日行业新闻/量化对照"
+            },
+            {
+              "description": "MRNA赢13亿美元专利上诉连涨，但未带动等权XBI",
               "status": "Priced_In",
-              "source_hint": "行业新闻/12月15日并购公告"
+              "source_hint": "12月29-30日诉讼与行情"
             },
             {
-              "description": "美联储12月加息25bp且10Y美债收益率超5%，持续压制长久期小盘生科估值",
+              "description": "赛诺菲购INSM及AZ购RYTM等年内并购利好已基本计价",
+              "status": "Priced_In",
+              "source_hint": "行业新闻/12月并购公告"
+            },
+            {
+              "description": "专利悬崖并购预期与AI制药趋势支撑2027年长期基本面",
               "status": "Active",
-              "source_hint": "12月9日FOMC决议/12月28日美债拍卖"
-            },
-            {
-              "description": "MRNA年涨超700%后年底回调超6%，高拥挤获利盘了结并向CIBR等板块外流",
-              "status": "Active",
-              "source_hint": "市场行情与资金流/12月28-29日新闻"
-            },
-            {
-              "description": "PRAX癫痫药Relutrigine遭FDA拒绝，部分管线临床审评催化被证伪",
-              "status": "Falsified",
-              "source_hint": "FDA审评/12月中旬公告"
-            },
-            {
-              "description": "2027年药企专利悬崖并购预期与61款年度FDA新药获批支撑板块长期基本面",
-              "status": "Active",
-              "source_hint": "SSGA研报/FDA统计截至12月21日"
+              "source_hint": "Zacks/William Blair研报"
             }
           ],
           "invalidation_conditions": [
-            "看多逻辑证伪（下破）：XBI有效跌破147.00美元（200日均线关键支撑），或热力图得分跌破35.0且Z_Trend低于-1.0。",
+            "看多逻辑证伪（下破）：XBI有效跌破147.00美元（逼近200日均线约147.50美元支撑），或热力图得分跌破35.0且Z_Trend低于-1.0。",
             "转强确认（上破）：XBI放量收复161.00美元（12月17日高点附近），热力图得分重返60.0以上且RRG重回Improving或Leading。",
-            "宏观与基本面恶化：10Y美债收益率持续站稳5.25%上方引发二次杀估值，或2027年Q1药企并购交易显著放缓。"
+            "宏观与催化恶化：10Y美债收益率站稳5.25%上方，或2027年1月26-27日FOMC出现超25bp加息信号，及1月JPM医疗大会后并购预期落空。"
           ],
           "leading_stocks": [
             "ALKS",
@@ -6876,7 +6876,48 @@
             "NTRA",
             "MRNA"
           ],
-          "citations": [],
+          "citations": [
+            {
+              "title": "financhill.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqDlvfAiqgSutvBc6Cd1BxguaE0SVg65yk7tbpeJC5q7XdaVPzmOfP8q0EOTvN_rRdx-DlXPnKxQQbJh7wW41Eq_JoEaLimOpRmMBYkB9QoK7gFmduQYsysPwMIyUCSTYwNZm3QQu_aclvseVwABkURklKZ1A="
+            },
+            {
+              "title": "zaobao.com.sg",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmMCuyUrkYNpzysJK1dK-Jl98fC01tO3qb9M6JasZRLYjPbZKwZ0vVCy1bBFH1dI1vBb8nF2zYf3hfQsrKlWypaTeAmHWY7-_uyFnbg4YisLVayhQgkR8Amc89_vr_Vvd5BewDlDlddzZuJbTf1E4pBXpTVwupGIEWwmmfKxELr3R84GrWsY7Xze4JfxCtl0OFv-BJLwgUGjsRoqboKYK-SuMFiWk1ese6R6B_NHIWabf8sEiFOjoTluuqM9E="
+            },
+            {
+              "title": "quantisnow.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE33_ZBaGSfb9Jju6LXhZHK0bgSBJ4dDnFzboSn3RL8ZQ1BY5KxBLai3iY_MjoolPRbn2ufhFLB8WBgpefcGH6JaRdNJmdzjIqGwwst3u4XjOL_ZcPoSydIUHbBspvb2cAo2TCQHd5YGwcmvvhHvEo5MzOec4svCDxaOZganYORhpwps7srXT0wNJX0kxRSyJKNNyayFs-XZar0uaTnDq_yMt9FwM4="
+            },
+            {
+              "title": "theguardian.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWXUH04khH5PyuxjcVn4SQKiMCvDUub6klGXqRHLxHWI77ob-0oTDpZ9NuBFk25AlyeHg_jfcPehxSdAexOSm3niwKAKe0V8vLqGDxa6dFaN8D3bQNGQ0Fq3EoGc7Sr8LL6qp5l2HkBhKJ7IdgdMIOh1Viy7vRc_0wvpoR4DQ1gGIDVGL97FCGMM6R56nsC-810A=="
+            },
+            {
+              "title": "biggo.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd4VOUYLG4I1Fs5Z4saLcsSvStY0d1Pcosemb7HAcbhGuUAvSCxVE68Tv2ZCmix10dXR25vpI630Rh--qDeuxaZRThlj63X0yL4KkXHJgXMZ9cnh2qaUGbttQk5t9W8yLzN3NnOUtz5bAW0AuGDRY4pKvYfAE__XZJ"
+            },
+            {
+              "title": "fool.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFziT7EbEVGCdK3Ak8scnEbxEl5QDv5Zy7H-ARCrJclr8Gz7ZsK8xqCC8uhvkJTfpZiIMxu6b4DYfwrvzO6Q8Y9ZFXZ_3hHTnmcrxSeijdfbnIVfeMtAr3stosOhpmtO5zHAXx6YPjZ8yIGle6oV7O87aGwMX_g36CYN_qi_ZefcNkKVCMFtgEYGZkOoxR6zqVKhlmUJ6FPwi41zjRVdd336hfIiiOWEZ7HwdpBHOfivfpXU63fwx0="
+            },
+            {
+              "title": "perplexity.ai",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPiMguVSPyta-zRU5kF_H4U-5enVZINiBtGaI0zz3-_9k5v59-iaMRtDzlbuQa8jcJ_ugMijzge6wDzrUyUywr_Px5AYUnLXdZTsa2HAL8Izj0V9SWL5LnveM="
+            },
+            {
+              "title": "thepharmaletter.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8ceJqtzej8vcq31Uv2JguBVgRRsvRWefkoU5J0YjYC7Kc5E9ldp3jGpzFTYqorHIbG9lApLOvYg_AJtYiy2gtPV-9LMzzhW42CwVLNIZJOKZ2dySM4TJ604A3jShHOsPqgCJYkpILYi8="
+            },
+            {
+              "title": "zacks.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqaARo790QdagXycvqz2McypruKhw8i17qAeWEgQpEx1X4GsIv8EyUg3VF2b-a3SB5_tvGOFIUKPeF3oXwGuAf6NM5nfMR66vdmOkKNQNgZa6QMBdiUFmOsrGif49kIw0GnWsf2dzUWKYH-TBmcioqWivt4v0H0HQR9nqQsJE4vEXxiJkclu3MXQVVuP2Kc6s-ej-MSuUMHPMJCDlN_wIs"
+            },
+            {
+              "title": "endpoints.news",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGirtOKftSpMPa2jtA9WZjpPCKFQv5MXv3uv3zBVgQqAkSupPeecWyZj9sg1uZ5tmLEVWV2CmUCDVOMi1L_c7DRoFfRXvU7nVhef-lzk9LKueo1PfGyXIJQF6JWRtTkV0ZTdJVoJK56jVSb_FW2qnWvtyXB2NS5V5mtBfSJADKpAi-915pUXgVAnPmd-Umcm19mQQ=="
+            }
+          ],
           "history_log": [
             {
               "date": "2026-12-29",
@@ -6885,6 +6926,14 @@
               "conviction": "Watch",
               "rotation_nature": "Crowded_Unwind",
               "summary": "首次建档：受年底获利了结与美债收益率升破5%冲击，XBI得分5日骤降15.17至48.20并转入Lagging，资金流向CIBR等强势赛道。"
+            },
+            {
+              "date": "2026-12-30",
+              "quadrant": "Lagging",
+              "score": 44.64,
+              "conviction": "Watch",
+              "rotation_nature": "Crowded_Unwind",
+              "summary": "XBI连续2日确认Lagging，得分跌至44.64；FOMC纪要偏鹰与CIBR吸金加剧退潮，MRNA赢诉反弹难挽指数。"
             }
           ]
         },
@@ -7740,13 +7789,13 @@
           "score_delta_5d": 1.7,
           "score_delta_20d": 13.0,
           "quadrant": "Leading",
-          "conviction": null,
-          "rotation_nature": null,
+          "conviction": "Bullish",
+          "rotation_nature": "Fundamental_Driven",
           "has_alert": true,
           "alert": {
             "trigger_type": "STATE_DRIFT",
             "detail": "STATE_DRIFT: unarchived strong sector (Leading, score=71.91)",
-            "ai_processed": 0
+            "ai_processed": 1
           },
           "trail": [
             {
@@ -8935,13 +8984,13 @@
           "score_delta_5d": 0.0,
           "score_delta_20d": -2.99,
           "quadrant": "Weakening",
-          "conviction": null,
-          "rotation_nature": null,
+          "conviction": "Watch",
+          "rotation_nature": "Fundamental_Driven",
           "has_alert": true,
           "alert": {
             "trigger_type": "QUADRANT_SHIFT",
             "detail": "QUADRANT_SHIFT: Leading->Weakening (2d confirmed) [KEY]",
-            "ai_processed": 0
+            "ai_processed": 1
           },
           "trail": [
             {
@@ -10825,7 +10874,7 @@
           "alert": {
             "trigger_type": "SCORE_DROP",
             "detail": "SCORE_DROP: 5d_delta=-16.31 (score=39.31)",
-            "ai_processed": 0
+            "ai_processed": 1
           },
           "trail": [
             {
@@ -11299,7 +11348,7 @@
           "alert": {
             "trigger_type": "SCORE_SURGE",
             "detail": "SCORE_SURGE: 5d_delta=+17.43 (score=37.10)",
-            "ai_processed": 0
+            "ai_processed": 1
           },
           "trail": [
             {
@@ -12460,7 +12509,7 @@
           "detail": "QUADRANT_SHIFT: Leading->Weakening (2d confirmed) [KEY]",
           "quadrant": "Weakening",
           "heatmap_score": 60.8,
-          "ai_processed": 0
+          "ai_processed": 1
         },
         {
           "symbol": "1621.T",
@@ -12469,7 +12518,7 @@
           "detail": "SCORE_DROP: 5d_delta=-16.31 (score=39.31)",
           "quadrant": "Weakening",
           "heatmap_score": 39.3,
-          "ai_processed": 0
+          "ai_processed": 1
         },
         {
           "symbol": "1623.T",
@@ -12478,7 +12527,7 @@
           "detail": "SCORE_SURGE: 5d_delta=+17.43 (score=37.10)",
           "quadrant": "Improving",
           "heatmap_score": 37.1,
-          "ai_processed": 0
+          "ai_processed": 1
         },
         {
           "symbol": "1627.T",
@@ -12487,7 +12536,7 @@
           "detail": "STATE_DRIFT: unarchived strong sector (Leading, score=71.91)",
           "quadrant": "Leading",
           "heatmap_score": 71.9,
-          "ai_processed": 0
+          "ai_processed": 1
         },
         {
           "symbol": "1622.T",
@@ -12616,6 +12665,169 @@
             }
           ]
         },
+        "1627.T": {
+          "symbol": "1627.T",
+          "name": "电力燃气",
+          "market": "JP",
+          "last_updated": "2026-12-30",
+          "current_conviction": "Bullish",
+          "rotation_nature": "Fundamental_Driven",
+          "invalidation_check": "首次建档",
+          "core_narrative": "1627.T连续10日稳居Leading象限，得分71.91，呈现盈利修复与非AI轮动共振。11月日本9大区域上调过网费强化中期业绩改善预期，叠加AI数据中心用电政策及核电审查推进。资金自半导体(2644.T)、银行(1631.T)等弱势板块流向机械、电力燃气与汽车等价值基建，消化了日银加息至1.5%及浜冈核电检查利空。",
+          "key_catalysts": [
+            {
+              "description": "11月9大区域上调过网费，支撑关西电力等中期盈利修复",
+              "status": "Active",
+              "source_hint": "行业费率改定与券商研报"
+            },
+            {
+              "description": "东电拟投10.2万亿日元建AI电网核电，自民党提数据中心扩容",
+              "status": "Active",
+              "source_hint": "日经报道与自民党政策提言"
+            },
+            {
+              "description": "泊原发3号机审查收尾且柏崎刈羽检查降级，核电重启提速",
+              "status": "Active",
+              "source_hint": "原子力规制委员会审查与东电公告"
+            },
+            {
+              "description": "大阪燃气回购800亿且九电HD上修业绩并增配，股东回报强化",
+              "status": "Active",
+              "source_hint": "公司披露与财报"
+            },
+            {
+              "description": "中东LNG高价致多社当期减益，政府重启冬季电燃气补贴对冲",
+              "status": "Active",
+              "source_hint": "行业财报汇总与政府措施"
+            }
+          ],
+          "invalidation_conditions": [
+            "1627.T复权收盘价跌破12350日元（11月末基准位）且连续5个交易日收于20日均线下方",
+            "板块热力图得分跌破50分，且RRG象限自Leading恶化至Weakening或Lagging",
+            "2027年Q1财报季中，关西电力(9503.T)下修2027年3月期经常利益指引至2900亿日元以下，或东京/大阪燃气缩减股东回报",
+            "泊原发3号机审查遇阻导致2027年早期重启落空，或中部电力(9502.T)浜冈追加检查引发全行业监管收紧及大额新增减值"
+          ],
+          "leading_stocks": [
+            "9503.T",
+            "9532.T",
+            "9531.T",
+            "9502.T",
+            "642A.T"
+          ],
+          "citations": [
+            {
+              "title": "note.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWHG4D1Z-nMgHDMkkjqf6ll2J9C41zoEs9n45kCS0xGaiVOVZZSnS2sY0SuCZ4kNMvZjwru-c5Xo7n5jcDuzMm0JcEYhc3uRd3hEg0eYOfWGo_7LHX4ijcDjyeir0ARx4lK4SkNR0="
+            },
+            {
+              "title": "kabutan.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRYSX4YbOJZm6g2v8phO1_bUz7rteqo9QyN4Bf5jX0IBjKoLN0a-xWL5F4SLg8fBJBlIqZco048Qu9nQOvf8L2CopJTtHj7VM7aN-pMvuVk78o1XXfcwNfOiCOUHYH_6Ja9S9X5Y54n_o="
+            },
+            {
+              "title": "jimin.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7t0jxms_si12rJPD7bFGOmslGIAdoRMQl1MFEa659zmnuO_LOj_AQSm1_ZmBgFTvnookfDOTKL0mG6_BtOSwA4YbJ-OPx0paPumO85ZZvk-7KIud-nlgG7QplFNzftj0adoIIGxw="
+            },
+            {
+              "title": "uhb.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE34Eftjp3uvJuCE9qiuDm1_GRRQxgbtnrCicg4JvD2twlLEky06fSAFRRQSacRN3AFzNyVF55czvotMhTURwNwGHwOBUWWjr6pyPEQVmFvnuNJtqyL93CehBd6luc40CI2qw=="
+            },
+            {
+              "title": "kabutan.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYdDnges7urG7F1PUeDG0QbngS88hGpje27w9Ed63ntTLPZwNDXkgz6dKL7WawT4zfKutgr86_9sUzwY8gmA02v2c1ogWHOnA1N8Ezn0rUom71jNTVJY0eJwDB6zk5dlm34xTz4LuCF48="
+            },
+            {
+              "title": "nomura.co.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXZBw_AdysaQH_ATBDbGl_2j509xPxBJCxajY-CmcUB7QM5Vad9rTaSvu-to7MnjKVdUTCzIF1BS6IIoYERDcaYlnavex5XIgiDzIqK-tiFIXTVO8MOgsugbcgsXlVYPFzovHpmB_Ww=="
+            },
+            {
+              "title": "alumina-ai.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxvMjrRMlWpFEYOxKr8ADHt2z62K7FWIvGd0-mGRADqva8U6geeCHqJBj5rUHNIXQAvh3fE9o-OFTniRRFzSD2PJWvGKFRQvkb4Bwp3kEhb9SVGIElgZSC"
+            },
+            {
+              "title": "monex.co.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6NCm194P-IhFfeTOR-MHmb5_zTfCz3Qv1HvOoo5_rw8p-VvtoZvHZTzGjKsV3CQ3qpP1l1vDC_sT8j5MKNhyEAFcsuSyGNJmUVMQ1B1pKhYHSUA3OnQHYv2FSLUjX0w=="
+            },
+            {
+              "title": "tepco.co.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_oTBUMzTbKMS0ztWKqigptGK3iX6iPK3P7yN_rHdKZ-3icC6b2ZvBJ96j2mTBudIcxO4wcfPbsigvuefEDpKx1OpQiZIhFouR4tuttXTHOldZelnn_0Uif1qadjMFZxyxClol_OKvf7qsIzJ4CsiIL3pD"
+            },
+            {
+              "title": "selectra.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDTJoD7-dJe-2bMtKh6AmpUBx7Nc1CfNybKbJ9ElmjzyVuHM0ISpzz3EOA_OlMP6A9azkLzEiIslEaTfV-xVIAc6BY_mSPgbdflhQ0OJ7qfEmkt4g6QXmST0RkHUDMHFRCL3vd3cwwQC7yHCidPrT1GTaa5B86JL7ysn-n0p1LMBwYCQ=="
+            }
+          ],
+          "history_log": [
+            {
+              "date": "2026-12-30",
+              "quadrant": "Leading",
+              "score": 71.91,
+              "conviction": "Bullish",
+              "rotation_nature": "Fundamental_Driven",
+              "summary": "首次建档：1627.T凭过网费上调、AI用电及核电推进稳居Leading(71.91)，承接半导体流出资金，评级Bullish。"
+            }
+          ]
+        },
+        "1628.T": {
+          "symbol": "1628.T",
+          "name": "运输物流",
+          "market": "JP",
+          "last_updated": "2026-12-30",
+          "current_conviction": "Watch",
+          "rotation_nature": "Fundamental_Driven",
+          "invalidation_check": "首次建档",
+          "core_narrative": "1628.T确认Leading转Weakening，20日得分降2.99至60.77。核心在于内部分化：权重64.8%的陆运受日银加息至1.50%推升利息负担拖累，Z_RSM转负(-0.081)；19.6%的海运受中东及古巴局势推升运价预期，支撑Z_RSR(+0.978)。资金偏向机械(1624.T)、电力燃气(1627.T)等强势板块，短期观望。",
+          "key_catalysts": [
+            {
+              "description": "12月28日美军空袭哈瓦那港附近设施，触发巴拿马运河及集装箱运价飙升预期，海运股大涨",
+              "status": "Active",
+              "source_hint": "行业新闻（12/30大纳会海运业+4.34%）"
+            },
+            {
+              "description": "霍尔木兹海峡通航持续受阻支撑高运价，邮船/商船三井等上调财年业绩预期并创阶段新高",
+              "status": "Active",
+              "source_hint": "FY27/3中报及行业新闻"
+            },
+            {
+              "description": "12月18日日银加息至1.50%且10Y日债维持2.78%，压制JR等高负债陆运估值",
+              "status": "Active",
+              "source_hint": "日本银行决议/国债收益率数据"
+            },
+            {
+              "description": "JR东日本3月调价带动中报运输营业利增24%并上修全年预期，但利好已充分计价",
+              "status": "Priced_In",
+              "source_hint": "9020.T FY27/3 Q2财报"
+            },
+            {
+              "description": "原油高位(布油约93美元)与司机人力成本刚性上升，持续挤压国内陆运快递盈利空间",
+              "status": "Active",
+              "source_hint": "行业新闻与宏观商品数据"
+            }
+          ],
+          "invalidation_conditions": [
+            "下行破位证伪：1628.T复权收盘价有效跌破22730日元（11月末基准位）或连续3日热力图得分跌破55.0分并进入Lagging象限",
+            "上行修复证伪：Z_RSM连续3个交易日站回+0.10上方且热力图得分重返63.0分以上，重新确认切入Leading象限",
+            "海运地缘退潮：中东或美古局势实质性缓和致SCFI集运指数单月跌幅超15%，日本邮船(9101.T)跌破20日均线",
+            "利率/盈利恶化：10年期日债收益率突破3.00%或JR东日本(9020.T)2027年2月Q3财报运输营业利润同比转负"
+          ],
+          "leading_stocks": [
+            "9020.T",
+            "9022.T",
+            "9101.T",
+            "9104.T",
+            "9201.T"
+          ],
+          "citations": [],
+          "history_log": [
+            {
+              "date": "2026-12-30",
+              "quadrant": "Weakening",
+              "score": 60.77,
+              "conviction": "Watch",
+              "rotation_nature": "Fundamental_Driven",
+              "summary": "首次建档：1628.T由Leading确认转入Weakening，高负债陆运受加息压制对冲海运地缘飙涨，评级Watch，聚焦资金向机械及电力燃气分流。"
+            }
+          ]
+        },
         "2516.T": {
           "symbol": "2516.T",
           "name": "Growth250",
@@ -12722,43 +12934,43 @@
           "symbol": "1621.T",
           "name": "医药品",
           "market": "JP",
-          "last_updated": "2026-12-29",
+          "last_updated": "2026-12-30",
           "current_conviction": "Watch",
           "rotation_nature": "Crowded_Unwind",
-          "invalidation_check": "逐条核对旧档案4项证伪条件：1)下行转Bearish条件(得分<40且Z_RSR<0，或收盘跌破32500日元致Z_Trend<0)未完全触发，当前得分41.83、Z_RSR为+0.434、收盘33960日元，但Z_Trend已由+0.438转负至-0.241，逼近预警阈值；2)上行转Bullish条件(得分>=65、Z_RSM>+0.20、重回Leading且站稳35500日元)未触发；3)财报证伪条件未到窗口期(武田2027-01-28、大塚HD2027-02-12)；4)美国MFN超预期强制降价升级条件未触发(12月26-29日无新细则)。",
-          "core_narrative": "延续避险抱团瓦解逻辑，1621.T得分降至41.83(5日-18.68)，Z_Trend转负(-0.241)。今日日经反弹1.35%，叠加中外制药(-2.21%)与大塚HD(-1.1%)除权超跌，板块无新增基本面利空。资金持续流向机械(76.0)、建设资材(72.8)、汽车运输机(68.6)等Leading板块，低位半导体与非铁亦获回补。",
+          "invalidation_check": "逐条核对2026-12-29证伪条件：1)下行证伪(转Bearish)：热力图得分39.31已跌破40触发子条件，但Z_RSR为+0.334未转负(<0)，且收盘34170日元高于32500、Z_Trend(-0.324)高于-0.50，未满足完整触发条件；2)除权修复观察(恢复Neutral)：今日(12-30)为大纳会当日尚未进入后3日窗口，且价格(34170<34500)、得分(39.31<48)及Z_Trend(-0.324<0)均未达标；3)上行证伪(转Bullish)：得分、Z_RSM及价格均远低于阈值，未触发；4)基本面/政策证伪：武田(2027-01-28)与大塚HD(2027-02-12)尚未披露财报，美国MFN/GLOBE无新增超预期强制降价细则，未触发。",
+          "core_narrative": "延续秋季避险抱团瓦解趋势，1621.T得分降至39.31(5日-16.31、20日-44.09)，Z_RSM下探至-1.507、Z_Trend弱至-0.324，惟Z_RSR仍守正(+0.334)。12月30日大纳会无新增利空，东证医药指数随除权消化反弹0.84%，权重第一三共(+1.72%)与アステラス(+1.0%)企稳而中外(-0.17%)偏弱。资金跷跷板继续偏向机械(71.9)、电力燃气(71.9)、汽车运输机(70.8)、建设资材(70.5)及不动产(68.4)等Leading板块，低位半导体(31.5)与钢铁非铁(37.1)亦呈Improving态势。",
           "key_catalysts": [
             {
-              "description": "12月29日中外与大塚除权超跌，医药跌0.72%居东证跌幅第2",
-              "status": "Active",
-              "source_hint": "株探/Yahoo金融行情(2026-12-29)"
-            },
-            {
-              "description": "AI回调避险抱团瓦解持续，中外制药触发5日/25日均线死叉",
-              "status": "Active",
-              "source_hint": "东证市况/株探技术面(2026-12-29)"
-            },
-            {
-              "description": "2027年度药价改定削减1550亿日元，长期收载品首用G1规则",
+              "description": "12月29日除权冲击初步消化，30日东证医药反弹0.84%",
               "status": "Priced_In",
-              "source_hint": "厚劳省与财务省折冲(2026-12-23)"
+              "source_hint": "Investing/Yahoo金融行情(2026-12-30)"
             },
             {
-              "description": "美国MFN药价政策持续压制中长期估值，日本上市延迟风险未消",
+              "description": "避险抱团瓦解延续，Z_RSM跌至-1.507，资金流向非AI板块",
               "status": "Active",
-              "source_hint": "中医协/行业政策报道(2026-12)"
+              "source_hint": "量化RRG轨迹/大纳会市况(2026-12-30)"
             },
             {
-              "description": "经产省2027年度预算拟拨1000亿日元支持革新药基地，海外业绩稳健",
+              "description": "2027年度药价改定削减1550亿日元，首用G1规则已计价",
+              "status": "Priced_In",
+              "source_hint": "中医协/大臣折冲(2026-12-23)"
+            },
+            {
+              "description": "美国MFN及GLOBE模型2027年1月启动数据收集压制估值",
               "status": "Active",
-              "source_hint": "日刊药业(2026-12-25)/主要药企财报"
+              "source_hint": "CMS最终规则/DLA Piper(2026-12)"
+            },
+            {
+              "description": "经产省拟拨千亿支持革新药，东和完成工厂收购",
+              "status": "Active",
+              "source_hint": "日刊药业/东和药品适时披露(2026-12-30)"
             }
           ],
           "invalidation_conditions": [
-            "下行证伪(转Bearish)：热力图得分跌破40且Z_RSR转负(<0)，或收盘跌破32500日元且Z_Trend维持<-0.50",
-            "除权修复观察(恢复Neutral)：大纳会后3个交易日内1621.T收复34500日元上方、得分回升至48以上且Z_Trend转正",
+            "下行证伪(转Bearish)：热力图得分维持40以下且Z_RSR转负(<0)，或收盘跌破32500日元且Z_Trend维持<-0.50",
+            "除权修复观察(恢复Neutral)：新年开市(大发会)后3个交易日内1621.T收复34500日元上方、得分回升至48以上且Z_Trend转正",
             "上行证伪(转Bullish)：得分重返65以上、Z_RSM升破+0.20重回Leading象限，且收盘站稳35500日元上方",
-            "基本面/政策证伪：武田(2027-01-28)或大塚HD(2027-02-12)下调全年指引，或美国MFN出台超预期强制降价细则"
+            "基本面/政策证伪：武田(2027-01-28)或大塚HD(2027-02-12)下调全年指引，或美国GLOBE/MFN出台超预期强制降价细则"
           ],
           "leading_stocks": [
             "4502.T",
@@ -12767,7 +12979,40 @@
             "4568.T",
             "4519.T"
           ],
-          "citations": [],
+          "citations": [
+            {
+              "title": "dlapiper.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDJXhPNjsYi7r2-hl5fuLe3AfshAwukh92qxyMc6NeOnGXtxFFlUe6AHbLW0BGYgbaF_3ELiL3rOUpGuV9MB5-2X3f7yjiZ_Dle640mLWme8KS76mMNaTbuXvxoPBELFYRDYQXU7kLXxoZShuu4E_qloFCNW0Xadoyvu5Tt0-k97NMk065ShARzSjSaNF5l1kM"
+            },
+            {
+              "title": "investing.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiwfcYJ-UqNVaU_NCI8rZMhAgXvVTQr3Wg0C8KBUNnHBh0j58y-Iqj8F3TXYB43XvdMacjJiSKZEsJrcvCbtmjB4BDI7e5P7ofCoPnO_RDpjqwBzKX3hulNhmcKbyZTFCy7U-dZeVK1aiHcdtMrGcGTPMb0uT3CcLV3KI="
+            },
+            {
+              "title": "investing.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0UNsDvKxAuswFfb6yXtc9Bw1WnsWysx53AwMKEtpINzC7ijJ2gP1KzsxlZFEmMsNdraK-g7zyV3ojoLK8-cVf_CsnCzkOPDaUAZwdgIUQfCp84H5AY43gdID7HwpdtYCVOokhmFAjSAscKLEj9kYaN-T4SY_j1YwDoyRg8Qge"
+            },
+            {
+              "title": "alpaca-tech.ai",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM3vVducIMl2Wa6jnI_lZKqHt01b_5GJMAgJ4YysYm_ltx4k6QE9Tn2DQ-SfXKkPNxzPCIyWzhu-t1Njc8Cgvzi5as7gvviD1zPJVrpiXjJLaceKLrH1zpWhDjKrCxy4E3bLf9fF0H77FSCWvi3Gxe2VugydY7xg4ziTA="
+            },
+            {
+              "title": "yahoo.co.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlFyMUMqRmFkH5eLYEBmt-3nI7RPXmrV71mvKKLaDvGEm2fjcJV1qbtDkMUXvMwj4QtHLcokx96ahJUdy9hVuzSoOCPGkXUyAdHxMKXu9l6Lo0BLep-thyFz381zKwgJa5M_qrqQ=="
+            },
+            {
+              "title": "yahoo.co.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-BNkO0fG23scE6AyPpjg3CBsscdvYgWRGgxYhZWclujezVzzVffo_W5AC2rcreBh2TQqg6Gif2rkErJJvoZaZYvZn80V0rbZS6dgFTuuOh6rHNPyhNXnaYrEuvPjttbcqSgympvjmbtwnCHQPTiThRFBkgMOl5oWrJcntXJCunw8czRtM"
+            },
+            {
+              "title": "m3.com",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6XAvdfpE9O39VsWaOQjYTk5-CrpFcNp2nVWbSMgTR-BNco7L1bgmGSYSqjGC5CK9OpUwbjvO97D_P4QVVlTRp8wgT3A2-QbwWRatfxDUU9sIpr4BXhX9cRm1tiBVF"
+            },
+            {
+              "title": "versaroc.co.jp",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHWTPl0kK5I5PZkK5HgFTbT65UeXMtmjNaJG_1FaUj1k80rVfrdA7z5pVhqa26-E83vzZKQFT5mVTquNCLU7EV2Y8Irp6vAKQ1d8vMdwacsZhDZP3UxcPbiuKfb8MUBTlTdirEinIjBgIcSZukbDIH6iYGJPl1NVMs22vX8Jp3Q9WydYV4dPfIIpRcWAlw2aVORqUKLLC7lH3bHcvS"
+            }
+          ],
           "history_log": [
             {
               "date": "2026-12-25",
@@ -12784,6 +13029,14 @@
               "conviction": "Watch",
               "rotation_nature": "Crowded_Unwind",
               "summary": "得分骤降至41.83逼近40阈值且Z_Trend转负，主因风险偏好回升与权重除权叠加超跌，无新基本面利空，评级由Neutral调至Watch严密跟踪破位风险。"
+            },
+            {
+              "date": "2026-12-30",
+              "quadrant": "Weakening",
+              "score": 39.31,
+              "conviction": "Watch",
+              "rotation_nature": "Crowded_Unwind",
+              "summary": "得分破40至39.31且Z_RSM探至-1.507，因Z_RSR未转负且大纳会东证医药反弹0.84%，维持Watch并警惕破位。"
             }
           ]
         },
@@ -12791,31 +13044,31 @@
           "symbol": "1623.T",
           "name": "钢铁非铁",
           "market": "JP",
-          "last_updated": "2026-12-29",
+          "last_updated": "2026-12-30",
           "current_conviction": "Watch",
           "rotation_nature": "Fundamental_Driven",
-          "invalidation_check": "首次建档",
-          "core_narrative": "首次建档。1623.T重仓电线三社与日本制铁，6月高点后受AI开支忧虑深跌。本次得分5日升15.92至33.15、Z_RSM达+0.500进入Improving，获钢板提价、铜库存偏紧及弱日元支撑。资金自电力燃气72.4等防御强势板块边际分流，与日本半导体33.2低位共振修复；但Z_RSR(-2.020)与Z_Trend(-1.171)仍弱，尚待确认。",
+          "invalidation_check": "逐条核对旧档案4条证伪条件均未触发：1) 1623.T收盘46,250日元，未跌破42,000或38,980日元；2) Z_RSM升至+0.673，稳居Improving，得分升至37.10（远高于20.0）；3) 12月30日LME铜现货结算价11,985美元/吨（3个月价12,016.5美元/吨），美元兑日元17时东京报162.45-48，均未破11,000与155.0；4) 电线三社无新财报下调光通信增速至负增长，但30日早盘受美半导体出口管制情绪扰动出现分化。",
+          "core_narrative": "1623.T得分5日升17.43至37.10，稳居Improving且反超日本半导体(31.5)。资金自机械(71.9)等强势板块边际流向低估周期股；内部钢铁接力，日本制铁创新高对冲电线三社受美出口管制早盘抛压。盘后美宣布对精炼铜加征15%关税，将成节后核心变量。因Z_RSR(-1.810)与Z_Trend(-0.948)仍负，维持Watch。",
           "key_catalysts": [
             {
-              "description": "东证非铁金属12月29日涨3.9%居首，三井金属联合开发功率半导体功能膜",
+              "description": "美东30日盘后美宣布2027年起精炼铜征15%关税(2028年30%)，尚未在日股计价",
               "status": "Active",
-              "source_hint": "行业新闻与行情数据"
+              "source_hint": "白宫公告与商品市场"
             },
             {
-              "description": "日本制铁连涨4日创725日元年初新高，低PBR修复与US Steel预期支撑",
+              "description": "日本制铁30日涨1.49%至735.8日元创新高，受益低PBR修复与US Steel预期",
               "status": "Active",
-              "source_hint": "日经报道与财报上修"
+              "source_hint": "东证大纳会行情与券商报告"
             },
             {
-              "description": "东京制铁2027年1月契约钢板提价2000-5000日元/吨，反倾销抑制低价进口",
+              "description": "东京制铁2027年1月钢板提价2000-5000日元/吨，反倾销抑制进口且需求偏紧",
               "status": "Active",
               "source_hint": "东京制铁公告"
             },
             {
-              "description": "中国显性铜库存跌破5万吨且矿山停产，LME铜近1.2万美元叠加美元兑日元约162.8",
+              "description": "电线三社30日早盘受美半导体出口管制冲击，尾盘5803.T收涨而5802/5801微跌分化",
               "status": "Active",
-              "source_hint": "大宗商品与外汇市场"
+              "source_hint": "日股行情与MINKABU"
             },
             {
               "description": "电线三社中报虽创历史新高，但AI基建监管及资本开支忧虑已致板块自高位深跌",
@@ -12826,8 +13079,8 @@
           "invalidation_conditions": [
             "1623.T复权收盘价有效跌破42,000日元（12月中旬震荡平台下沿）或38,980日元（2026年11月25日年内低点）。",
             "量化指标Z_RSM再度转负（跌破0.00），导致RRG象限退回Lagging且热力图得分回落至20.0以下。",
-            "LME铜价持续跌破11,000美元/吨，或美元兑日元大幅升值跌破155.0，削弱非铁金属盈利预期。",
-            "前五大重仓中电线三社（5802.T/5803.T/5801.T）在后续财报中将AI数据中心光通信业务增速指引下调至负增长。"
+            "LME铜价回吐关税涨幅并持续跌破11,000美元/吨，或美元兑日元大幅升值跌破155.0，削弱非铁盈利预期。",
+            "前五大重仓电线三社（5802.T/5803.T/5801.T）后续财报下调AI光通信增速至负增长，或美方将铜衍生品纳入高关税。"
           ],
           "leading_stocks": [
             "5802.T",
@@ -12836,48 +13089,7 @@
             "5713.T",
             "5801.T"
           ],
-          "citations": [
-            {
-              "title": "money-bu-jpx.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqHiK2vKxmldA_HWvY7poMN2J7imivyORVa0zqKDyHiCVR9BqjMMxtvz3tEttHWNisBV_NwuxvrYFEgBjlMagSEzEWLewAtCMa8z1Hrm7oJ7fQZyiAR1ugx9TQ"
-            },
-            {
-              "title": "yahoo.co.jp",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4mC-CjGvk90C0hQHDcTIW4JdiygJtybKUV9iS7UD8M770fCfpp5pkaj_z4KFOD4tDgSfHZGJHVOkKvv_yj7NCGbb2wd_yyER8pUI2FCWRGTRYQLzIxy7vtUy1UEqmHg_Q0vGF3US813xggM1_D3fNe9fqitQMd5ETuXKjGpUk2cuYnKEUyA=="
-            },
-            {
-              "title": "share-talk.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjoeAU034sY9WRF2HdEZKksBT-mkyd9UF42tdo15A6wFQslByIFuyqeadgP-CQz8RkQQqtaXXPxKCb8SkCVXSDmxUTcs3lE68RpO5WS9hEXssNGv8l_UABcTgt5Rj9UxwFA7umNlQTCT9DED42RMZoLbwiaNYct8hU5VkBdyozh1z861frIw6-"
-            },
-            {
-              "title": "tbladvisory.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWqJ_GgPdlPPK0AKG6EMXkg4bgxzggImeT9a3UTsdHW0DAYU5QoHhXL2kGunqCqwOUer6jKYDclnKjKeekoumO5SALumCYyPQM1y50GeYyzNdvxcZnlfcJPw=="
-            },
-            {
-              "title": "kenzai-times.com",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRHLFLUZJY5gP4JOzD0jkhb50CbZ4xlJ7Uk_RJTxZE90g_kVrTBbiB3bMqVtqsHsCUlf3Wje-6R4zSit2YUCj0-s9kLgSobVVVJDcz9DUtHb7-jABP6bUJ5pIVHsTW2NaiCLVv0zt0H736IUNVqSPr2myljB9i5WvS"
-            },
-            {
-              "title": "hirogin-sec.co.jp",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqXeqIPRIxKORqTcMCXS3pvDEytqCrOayhKOyhFNe6HCQh1aNiOQiOWNZEiR8SvQ_uQk_rnnFnewY-zR8Hmfidp6RD4ZLAQImXrwwuUNFXSe0XIsgEHteXcuGKjwctpEkyZYhSKza3wPuDY88NSbGUZqiHcXwuhvKc-5c2-5a03qJ53j8oK2jB_85EZkCT3VyrR9O9C8P-4zE-6A=="
-            },
-            {
-              "title": "kabutan.jp",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5WLgTP94c8_C9n1BxoCQ9kMivxAPmekBl8jqNiadL8fHnOx3MkA3k7acHlm2o3QpIarhechhF0kOf1ESjwNFhM9hQxZzVT--XRCRE8nYCKRVC_ZxHsbS9EfXqH_prKfDGd8_AGtupouI="
-            },
-            {
-              "title": "response.jp",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENK-gAwwPPTiBr6xwXAkOW7z3J_TDCdj7v5x9hoSfOg9Um3QSxeos_tpdItqg9ICFkpkGKuk2h62Ro_4m9-kgu3UAPtRStNqZXr_2Gwa03ZP0w-EDWZwtI_BztZqyVAHJ7vtdUcRFFkfo_"
-            },
-            {
-              "title": "nomura.co.jp",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6B8JTl5MjOeYdtcHa5L1pg8xq2VzNmrB9J-GMpZ7YDHErqssNYxt1QXLSsUKqaXbb-uAdw2neLsYdnvUHva2iyq_sptXAvFgyTyXpq2EofJWiyAYjYeOO-o_FYo2RgPp-QzdbRXaTbypEwNuZhS3bcj9EjOBlJafhGLNEODcqIvVNPc9h2UpRTzz7hFpIwLvlPsE2Os="
-            },
-            {
-              "title": "smbcnikko.co.jp",
-              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5gTmkIyHemK6dXpZ4BIpWphp_EkkstjqrSbHNnHFqpUPjoYCZXPj3r-j79K_jiV7DYdGgyIoRWg3YHAGMPkC6hjKcq8ao-VhIj2ReY0JQTmG5Zxp_oOg82Mq-IDnTgX1Z7a-5m8qVDrRd7DZ3MkxZDdaOXwaIDlJnS5UbsfrgXzUs0ZsxENfbEU4scp9JHEYg"
-            }
-          ],
+          "citations": [],
           "history_log": [
             {
               "date": "2026-12-29",
@@ -12886,6 +13098,14 @@
               "conviction": "Watch",
               "rotation_nature": "Fundamental_Driven",
               "summary": "首次建档：1623.T得分5日升15.92至33.15并稳居Improving，受钢价上调、低PBR修复与非铁反弹共振推动，但绝对趋势偏弱予Watch。"
+            },
+            {
+              "date": "2026-12-30",
+              "quadrant": "Improving",
+              "score": 37.1,
+              "conviction": "Watch",
+              "rotation_nature": "Fundamental_Driven",
+              "summary": "1623.T得分升至37.10，钢铁接力领涨对冲电线分化；盘后美宣布精炼铜加征15%关税成为节后关键变量，趋势仍负暂维持Watch。"
             }
           ]
         },
@@ -12962,8 +13182,8 @@
           "daily_return_pct": 6.25,
           "rvol": 3.83,
           "breakout_days": 60,
-          "market_cap": 65944828125.0,
-          "market_cap_display": "¥659亿"
+          "market_cap": 70066379883.0,
+          "market_cap_display": "¥701亿"
         },
         {
           "trade_date": "2026-12-30",
@@ -12975,8 +13195,8 @@
           "daily_return_pct": 11.66,
           "rvol": 2.63,
           "breakout_days": 60,
-          "market_cap": 63438372135.0,
-          "market_cap_display": "¥634亿"
+          "market_cap": 70832513523.0,
+          "market_cap_display": "¥708亿"
         }
       ],
       "breadth": {
